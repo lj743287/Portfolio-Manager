@@ -1,13 +1,12 @@
-name: Market Conditions (23:00 UTC)
+name: Market Conditions (01:05 UTC)
 
 on:
   workflow_dispatch:
   schedule:
     # Run after the US market close so the latest completed session is available.
-    - cron: "0 23 * * *"
+    - cron: "5 1 * * *"
   push:
     paths:
-      - ".github/workflows/market_conditions.yml"
       - "scripts/build_market_conditions.py"
       - "scripts/apply_sp500_market_patch.py"
 
