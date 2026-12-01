@@ -1,78 +1,78 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-30T04:02:44.231886+00:00",
-  "as_of_market_date": "2026-11-27",
+  "generated_at_utc": "2026-12-01T17:12:19.014271+00:00",
+  "as_of_market_date": "2026-12-01",
   "source": "Alpaca IEX",
   "universe": {
     "exchanges": [
       "NASDAQ",
       "NYSE"
     ],
-    "catalogue_symbols": 5479,
-    "valid_history_symbols": 5476,
-    "eligible_symbols": 3112,
+    "catalogue_symbols": 5477,
+    "valid_history_symbols": 5474,
+    "eligible_symbols": 3108,
     "failed_symbols": 3,
     "filters": {
       "min_price": 3.0,
       "min_avg_dollar_volume_20d": 250000.0,
       "min_daily_volume_for_4pct": 100000.0
     },
-    "valid_symbols": 5476,
+    "valid_symbols": 5474,
     "minimum_price": 3.0,
     "minimum_average_dollar_volume": 250000.0
   },
   "current": {
-    "date": "2026-11-27",
-    "coverage": 5451,
-    "eligible": 2716,
-    "up_4": 20,
+    "date": "2026-12-01",
+    "coverage": 4359,
+    "eligible": 2698,
+    "up_4": 15,
     "down_4": 2,
-    "up_45_10": 4,
+    "up_45_10": 8,
     "sp500_covered": 494,
-    "sp500_above_50ma": 313,
-    "sp500_pct_above_50ma": 63.36,
-    "up_25_quarter": 534,
-    "down_25_quarter": 646,
-    "bull_34_13": 1097,
-    "bear_34_13": 936,
-    "up_25_month": 85,
-    "down_25_month": 208,
-    "up_50_month": 9,
-    "down_50_month": 6,
-    "up_45_10_ma": 7.1,
-    "strong_buying_days_10": 3,
-    "strong_selling_days_10": 4
+    "sp500_above_50ma": 323,
+    "sp500_pct_above_50ma": 65.38,
+    "up_25_quarter": 632,
+    "down_25_quarter": 585,
+    "bull_34_13": 1235,
+    "bear_34_13": 849,
+    "up_25_month": 106,
+    "down_25_month": 80,
+    "up_50_month": 15,
+    "down_50_month": 3,
+    "up_45_10_ma": 6.2,
+    "strong_buying_days_10": 5,
+    "strong_selling_days_10": 3
   },
   "ten_day_ratio": {
-    "date": "2026-11-27",
-    "up_total": 597,
-    "down_total": 1004,
-    "ratio": 0.595,
+    "date": "2026-12-01",
+    "up_total": 684,
+    "down_total": 824,
+    "ratio": 0.83,
     "infinite": false
   },
   "oneq": {
     "symbol": "ONEQ",
-    "close": 95.02,
-    "ma10": 94.793,
-    "ma20": 97.0078,
-    "ret10_pct": -4.942,
+    "close": 97.495,
+    "ma10": 94.6295,
+    "ma20": 96.7432,
+    "ret10_pct": 0.822,
     "above": false
   },
   "condition": {
-    "label": "Red",
-    "raw_label": "Red",
-    "colour": "red",
-    "score": 17,
-    "points": 1,
+    "label": "Green",
+    "raw_label": "Green",
+    "colour": "green",
+    "score": 83,
+    "points": 5,
     "max_points": 6,
-    "positive_signals": 1,
+    "positive_signals": 3,
     "total_signals": 4,
-    "action": "The market tailwind is weak. Be highly selective and require exceptional stock-level setup and entry confirmation.",
+    "action": "Market momentum and breadth impulse are supportive. This is an environment signal only; individual entries still require the full setup and ORH trigger.",
     "breadth_cap": false,
     "breadth_cap_threshold": 30,
     "tests": {
-      "oneq_momentum": false,
-      "ten_day_breadth_momentum": false,
+      "oneq_momentum": true,
+      "ten_day_breadth_momentum": true,
       "sp500_participation_trend": true,
       "oneq_trend": false
     },
@@ -83,27 +83,17 @@
       "oneq_trend": 1
     },
     "signals": {
-      "oneq_ret10_pct": -4.942,
-      "ten_day_ratio_current": 0.595,
-      "ten_day_ratio_5_sessions_ago": 0.766,
-      "ten_day_ratio_change_5": -0.171,
-      "sp500_pct_above_50ma_current": 63.36,
-      "sp500_pct_above_50ma_5_sessions_ago": 48.79,
-      "sp500_pct_above_50ma_change_5": 14.57
+      "oneq_ret10_pct": 0.822,
+      "ten_day_ratio_current": 0.83,
+      "ten_day_ratio_5_sessions_ago": 0.468,
+      "ten_day_ratio_change_5": 0.362,
+      "sp500_pct_above_50ma_current": 65.38,
+      "sp500_pct_above_50ma_5_sessions_ago": 52.02,
+      "sp500_pct_above_50ma_change_5": 13.36
     }
   },
   "history": {
     "daily_breadth": [
-      {
-        "date": "2026-07-23",
-        "up_4": 45,
-        "down_4": 99
-      },
-      {
-        "date": "2026-07-24",
-        "up_4": 56,
-        "down_4": 103
-      },
       {
         "date": "2026-07-27",
         "up_4": 132,
@@ -156,7 +146,7 @@
       },
       {
         "date": "2026-08-10",
-        "up_4": 77,
+        "up_4": 75,
         "down_4": 68
       },
       {
@@ -241,7 +231,7 @@
       },
       {
         "date": "2026-09-02",
-        "up_4": 75,
+        "up_4": 74,
         "down_4": 20
       },
       {
@@ -281,7 +271,7 @@
       },
       {
         "date": "2026-09-15",
-        "up_4": 39,
+        "up_4": 38,
         "down_4": 97
       },
       {
@@ -401,7 +391,7 @@
       },
       {
         "date": "2026-10-19",
-        "up_4": 34,
+        "up_4": 33,
         "down_4": 20
       },
       {
@@ -543,84 +533,80 @@
         "date": "2026-11-27",
         "up_4": 20,
         "down_4": 2
+      },
+      {
+        "date": "2026-11-30",
+        "up_4": 125,
+        "down_4": 55
+      },
+      {
+        "date": "2026-12-01",
+        "up_4": 15,
+        "down_4": 2
       }
     ],
     "ten_day_ratio": [
       {
-        "date": "2026-07-23",
-        "up_total": 45,
-        "down_total": 99,
-        "ratio": 0.455,
-        "infinite": false
-      },
-      {
-        "date": "2026-07-24",
-        "up_total": 101,
-        "down_total": 202,
-        "ratio": 0.5,
-        "infinite": false
-      },
-      {
         "date": "2026-07-27",
-        "up_total": 233,
-        "down_total": 259,
-        "ratio": 0.9,
+        "up_total": 132,
+        "down_total": 57,
+        "ratio": 2.316,
         "infinite": false
       },
       {
         "date": "2026-07-28",
-        "up_total": 357,
-        "down_total": 389,
-        "ratio": 0.918,
+        "up_total": 256,
+        "down_total": 187,
+        "ratio": 1.369,
         "infinite": false
       },
       {
         "date": "2026-07-29",
-        "up_total": 426,
-        "down_total": 575,
-        "ratio": 0.741,
+        "up_total": 325,
+        "down_total": 373,
+        "ratio": 0.871,
         "infinite": false
       },
       {
         "date": "2026-07-30",
-        "up_total": 579,
-        "down_total": 648,
-        "ratio": 0.894,
+        "up_total": 478,
+        "down_total": 446,
+        "ratio": 1.072,
         "infinite": false
       },
       {
         "date": "2026-07-31",
-        "up_total": 624,
-        "down_total": 706,
-        "ratio": 0.884,
+        "up_total": 523,
+        "down_total": 504,
+        "ratio": 1.038,
         "infinite": false
       },
       {
         "date": "2026-08-03",
-        "up_total": 785,
-        "down_total": 720,
-        "ratio": 1.09,
+        "up_total": 684,
+        "down_total": 518,
+        "ratio": 1.32,
         "infinite": false
       },
       {
         "date": "2026-08-04",
-        "up_total": 1011,
-        "down_total": 751,
-        "ratio": 1.346,
+        "up_total": 910,
+        "down_total": 549,
+        "ratio": 1.658,
         "infinite": false
       },
       {
         "date": "2026-08-05",
-        "up_total": 1089,
-        "down_total": 841,
-        "ratio": 1.295,
+        "up_total": 988,
+        "down_total": 639,
+        "ratio": 1.546,
         "infinite": false
       },
       {
         "date": "2026-08-06",
-        "up_total": 1140,
-        "down_total": 850,
-        "ratio": 1.341,
+        "up_total": 1084,
+        "down_total": 747,
+        "ratio": 1.451,
         "infinite": false
       },
       {
@@ -632,72 +618,72 @@
       },
       {
         "date": "2026-08-10",
-        "up_total": 1206,
+        "up_total": 1204,
         "down_total": 804,
-        "ratio": 1.5,
+        "ratio": 1.498,
         "infinite": false
       },
       {
         "date": "2026-08-11",
-        "up_total": 1135,
+        "up_total": 1133,
         "down_total": 725,
-        "ratio": 1.566,
+        "ratio": 1.563,
         "infinite": false
       },
       {
         "date": "2026-08-12",
-        "up_total": 1155,
+        "up_total": 1153,
         "down_total": 569,
-        "ratio": 2.03,
+        "ratio": 2.026,
         "infinite": false
       },
       {
         "date": "2026-08-13",
-        "up_total": 1122,
+        "up_total": 1120,
         "down_total": 539,
-        "ratio": 2.082,
+        "ratio": 2.078,
         "infinite": false
       },
       {
         "date": "2026-08-14",
-        "up_total": 1137,
+        "up_total": 1135,
         "down_total": 506,
-        "ratio": 2.247,
+        "ratio": 2.243,
         "infinite": false
       },
       {
         "date": "2026-08-17",
-        "up_total": 1017,
+        "up_total": 1015,
         "down_total": 550,
-        "ratio": 1.849,
+        "ratio": 1.845,
         "infinite": false
       },
       {
         "date": "2026-08-18",
-        "up_total": 816,
+        "up_total": 814,
         "down_total": 643,
-        "ratio": 1.269,
+        "ratio": 1.266,
         "infinite": false
       },
       {
         "date": "2026-08-19",
-        "up_total": 915,
+        "up_total": 913,
         "down_total": 609,
-        "ratio": 1.502,
+        "ratio": 1.499,
         "infinite": false
       },
       {
         "date": "2026-08-20",
-        "up_total": 856,
+        "up_total": 854,
         "down_total": 577,
-        "ratio": 1.484,
+        "ratio": 1.48,
         "infinite": false
       },
       {
         "date": "2026-08-21",
-        "up_total": 765,
+        "up_total": 763,
         "down_total": 546,
-        "ratio": 1.401,
+        "ratio": 1.397,
         "infinite": false
       },
       {
@@ -751,128 +737,128 @@
       },
       {
         "date": "2026-09-02",
-        "up_total": 498,
+        "up_total": 497,
         "down_total": 474,
-        "ratio": 1.051,
+        "ratio": 1.049,
         "infinite": false
       },
       {
         "date": "2026-09-03",
-        "up_total": 541,
+        "up_total": 540,
         "down_total": 418,
-        "ratio": 1.294,
+        "ratio": 1.292,
         "infinite": false
       },
       {
         "date": "2026-09-04",
-        "up_total": 501,
+        "up_total": 500,
         "down_total": 433,
-        "ratio": 1.157,
+        "ratio": 1.155,
         "infinite": false
       },
       {
         "date": "2026-09-08",
-        "up_total": 569,
+        "up_total": 568,
         "down_total": 476,
-        "ratio": 1.195,
+        "ratio": 1.193,
         "infinite": false
       },
       {
         "date": "2026-09-09",
-        "up_total": 520,
+        "up_total": 519,
         "down_total": 557,
-        "ratio": 0.934,
+        "ratio": 0.932,
         "infinite": false
       },
       {
         "date": "2026-09-10",
-        "up_total": 513,
+        "up_total": 512,
         "down_total": 611,
-        "ratio": 0.84,
+        "ratio": 0.838,
         "infinite": false
       },
       {
         "date": "2026-09-11",
-        "up_total": 466,
+        "up_total": 465,
         "down_total": 605,
-        "ratio": 0.77,
+        "ratio": 0.769,
         "infinite": false
       },
       {
         "date": "2026-09-14",
-        "up_total": 540,
+        "up_total": 539,
         "down_total": 616,
-        "ratio": 0.877,
+        "ratio": 0.875,
         "infinite": false
       },
       {
         "date": "2026-09-15",
-        "up_total": 553,
+        "up_total": 551,
         "down_total": 681,
-        "ratio": 0.812,
+        "ratio": 0.809,
         "infinite": false
       },
       {
         "date": "2026-09-16",
-        "up_total": 567,
+        "up_total": 565,
         "down_total": 651,
-        "ratio": 0.871,
+        "ratio": 0.868,
         "infinite": false
       },
       {
         "date": "2026-09-17",
-        "up_total": 610,
+        "up_total": 609,
         "down_total": 650,
-        "ratio": 0.938,
+        "ratio": 0.937,
         "infinite": false
       },
       {
         "date": "2026-09-18",
-        "up_total": 580,
+        "up_total": 579,
         "down_total": 684,
-        "ratio": 0.848,
+        "ratio": 0.846,
         "infinite": false
       },
       {
         "date": "2026-09-21",
-        "up_total": 625,
+        "up_total": 624,
         "down_total": 676,
-        "ratio": 0.925,
+        "ratio": 0.923,
         "infinite": false
       },
       {
         "date": "2026-09-22",
-        "up_total": 605,
+        "up_total": 604,
         "down_total": 623,
-        "ratio": 0.971,
+        "ratio": 0.97,
         "infinite": false
       },
       {
         "date": "2026-09-23",
-        "up_total": 589,
+        "up_total": 588,
         "down_total": 656,
-        "ratio": 0.898,
+        "ratio": 0.896,
         "infinite": false
       },
       {
         "date": "2026-09-24",
-        "up_total": 609,
+        "up_total": 608,
         "down_total": 647,
-        "ratio": 0.941,
+        "ratio": 0.94,
         "infinite": false
       },
       {
         "date": "2026-09-25",
-        "up_total": 585,
+        "up_total": 584,
         "down_total": 652,
-        "ratio": 0.897,
+        "ratio": 0.896,
         "infinite": false
       },
       {
         "date": "2026-09-28",
-        "up_total": 520,
+        "up_total": 519,
         "down_total": 614,
-        "ratio": 0.847,
+        "ratio": 0.845,
         "infinite": false
       },
       {
@@ -975,72 +961,72 @@
       },
       {
         "date": "2026-10-19",
-        "up_total": 537,
+        "up_total": 536,
         "down_total": 784,
-        "ratio": 0.685,
+        "ratio": 0.684,
         "infinite": false
       },
       {
         "date": "2026-10-20",
-        "up_total": 585,
+        "up_total": 584,
         "down_total": 750,
-        "ratio": 0.78,
+        "ratio": 0.779,
         "infinite": false
       },
       {
         "date": "2026-10-21",
-        "up_total": 635,
+        "up_total": 634,
         "down_total": 703,
-        "ratio": 0.903,
+        "ratio": 0.902,
         "infinite": false
       },
       {
         "date": "2026-10-22",
-        "up_total": 743,
+        "up_total": 742,
         "down_total": 819,
-        "ratio": 0.907,
+        "ratio": 0.906,
         "infinite": false
       },
       {
         "date": "2026-10-23",
-        "up_total": 715,
+        "up_total": 714,
         "down_total": 840,
-        "ratio": 0.851,
+        "ratio": 0.85,
         "infinite": false
       },
       {
         "date": "2026-10-26",
-        "up_total": 747,
+        "up_total": 746,
         "down_total": 817,
-        "ratio": 0.914,
+        "ratio": 0.913,
         "infinite": false
       },
       {
         "date": "2026-10-27",
-        "up_total": 888,
+        "up_total": 887,
         "down_total": 776,
-        "ratio": 1.144,
+        "ratio": 1.143,
         "infinite": false
       },
       {
         "date": "2026-10-28",
-        "up_total": 985,
+        "up_total": 984,
         "down_total": 597,
-        "ratio": 1.65,
+        "ratio": 1.648,
         "infinite": false
       },
       {
         "date": "2026-10-29",
-        "up_total": 881,
+        "up_total": 880,
         "down_total": 620,
-        "ratio": 1.421,
+        "ratio": 1.419,
         "infinite": false
       },
       {
         "date": "2026-10-30",
-        "up_total": 903,
+        "up_total": 902,
         "down_total": 751,
-        "ratio": 1.202,
+        "ratio": 1.201,
         "infinite": false
       },
       {
@@ -1175,21 +1161,23 @@
         "down_total": 1004,
         "ratio": 0.595,
         "infinite": false
+      },
+      {
+        "date": "2026-11-30",
+        "up_total": 690,
+        "down_total": 1014,
+        "ratio": 0.68,
+        "infinite": false
+      },
+      {
+        "date": "2026-12-01",
+        "up_total": 684,
+        "down_total": 824,
+        "ratio": 0.83,
+        "infinite": false
       }
     ],
     "sp500_above_50ma": [
-      {
-        "date": "2026-07-23",
-        "pct": 57.72,
-        "above": 284,
-        "covered": 492
-      },
-      {
-        "date": "2026-07-24",
-        "pct": 64.84,
-        "above": 319,
-        "covered": 492
-      },
       {
         "date": "2026-07-27",
         "pct": 67.68,
@@ -1717,19 +1705,21 @@
         "pct": 63.36,
         "above": 313,
         "covered": 494
+      },
+      {
+        "date": "2026-11-30",
+        "pct": 62.55,
+        "above": 309,
+        "covered": 494
+      },
+      {
+        "date": "2026-12-01",
+        "pct": 65.38,
+        "above": 323,
+        "covered": 494
       }
     ],
     "up_45_10_ma": [
-      {
-        "date": "2026-07-23",
-        "count": 3,
-        "ma10": 5.7
-      },
-      {
-        "date": "2026-07-24",
-        "count": 3,
-        "ma10": 5.2
-      },
       {
         "date": "2026-07-27",
         "count": 0,
@@ -1787,93 +1777,93 @@
       },
       {
         "date": "2026-08-11",
-        "count": 39,
-        "ma10": 14.2
+        "count": 38,
+        "ma10": 14.1
       },
       {
         "date": "2026-08-12",
-        "count": 71,
-        "ma10": 21.1
+        "count": 70,
+        "ma10": 20.9
       },
       {
         "date": "2026-08-13",
-        "count": 38,
-        "ma10": 24.6
+        "count": 37,
+        "ma10": 24.3
       },
       {
         "date": "2026-08-14",
-        "count": 47,
-        "ma10": 29.0
+        "count": 46,
+        "ma10": 28.6
       },
       {
         "date": "2026-08-17",
-        "count": 26,
-        "ma10": 31.1
+        "count": 25,
+        "ma10": 30.6
       },
       {
         "date": "2026-08-18",
         "count": 16,
-        "ma10": 31.7
+        "ma10": 31.2
       },
       {
         "date": "2026-08-19",
         "count": 21,
-        "ma10": 33.1
+        "ma10": 32.6
       },
       {
         "date": "2026-08-20",
-        "count": 18,
-        "ma10": 33.2
+        "count": 17,
+        "ma10": 32.6
       },
       {
         "date": "2026-08-21",
-        "count": 17,
-        "ma10": 31.9
+        "count": 16,
+        "ma10": 31.2
       },
       {
         "date": "2026-08-24",
         "count": 14,
-        "ma10": 30.7
+        "ma10": 30.0
       },
       {
         "date": "2026-08-25",
         "count": 16,
-        "ma10": 28.4
+        "ma10": 27.8
       },
       {
         "date": "2026-08-26",
         "count": 13,
-        "ma10": 22.6
+        "ma10": 22.1
       },
       {
         "date": "2026-08-27",
         "count": 11,
-        "ma10": 19.9
+        "ma10": 19.5
       },
       {
         "date": "2026-08-28",
         "count": 6,
-        "ma10": 15.8
+        "ma10": 15.5
       },
       {
         "date": "2026-08-31",
         "count": 9,
-        "ma10": 14.1
+        "ma10": 13.9
       },
       {
         "date": "2026-09-01",
         "count": 7,
-        "ma10": 13.2
+        "ma10": 13.0
       },
       {
         "date": "2026-09-02",
         "count": 4,
-        "ma10": 11.5
+        "ma10": 11.3
       },
       {
         "date": "2026-09-03",
         "count": 5,
-        "ma10": 10.2
+        "ma10": 10.1
       },
       {
         "date": "2026-09-04",
@@ -2169,393 +2159,393 @@
         "date": "2026-11-27",
         "count": 4,
         "ma10": 7.1
+      },
+      {
+        "date": "2026-11-30",
+        "count": 6,
+        "ma10": 6.4
+      },
+      {
+        "date": "2026-12-01",
+        "count": 8,
+        "ma10": 6.2
       }
     ],
     "primary_breadth": [
       {
-        "date": "2026-07-23",
-        "up": 691,
-        "down": 482
-      },
-      {
-        "date": "2026-07-24",
-        "up": 714,
-        "down": 499
-      },
-      {
         "date": "2026-07-27",
-        "up": 794,
-        "down": 463
+        "up": 793,
+        "down": 462
       },
       {
         "date": "2026-07-28",
-        "up": 850,
-        "down": 493
+        "up": 849,
+        "down": 492
       },
       {
         "date": "2026-07-29",
         "up": 795,
-        "down": 537
+        "down": 536
       },
       {
         "date": "2026-07-30",
-        "up": 807,
-        "down": 474
+        "up": 806,
+        "down": 473
       },
       {
         "date": "2026-07-31",
-        "up": 783,
-        "down": 502
+        "up": 782,
+        "down": 501
       },
       {
         "date": "2026-08-03",
-        "up": 849,
-        "down": 452
+        "up": 848,
+        "down": 451
       },
       {
         "date": "2026-08-04",
-        "up": 995,
-        "down": 384
+        "up": 994,
+        "down": 383
       },
       {
         "date": "2026-08-05",
-        "up": 955,
-        "down": 404
+        "up": 954,
+        "down": 403
       },
       {
         "date": "2026-08-06",
         "up": 918,
-        "down": 426
+        "down": 425
       },
       {
         "date": "2026-08-07",
         "up": 995,
-        "down": 399
+        "down": 398
       },
       {
         "date": "2026-08-10",
-        "up": 951,
+        "up": 950,
         "down": 392
       },
       {
         "date": "2026-08-11",
-        "up": 979,
+        "up": 978,
         "down": 396
       },
       {
         "date": "2026-08-12",
-        "up": 1004,
+        "up": 1003,
         "down": 377
       },
       {
         "date": "2026-08-13",
-        "up": 1028,
+        "up": 1027,
         "down": 367
       },
       {
         "date": "2026-08-14",
-        "up": 1039,
+        "up": 1038,
         "down": 349
       },
       {
         "date": "2026-08-17",
-        "up": 996,
+        "up": 995,
         "down": 359
       },
       {
         "date": "2026-08-18",
-        "up": 928,
+        "up": 927,
         "down": 391
       },
       {
         "date": "2026-08-19",
-        "up": 980,
+        "up": 979,
         "down": 386
       },
       {
         "date": "2026-08-20",
-        "up": 895,
+        "up": 894,
         "down": 425
       },
       {
         "date": "2026-08-21",
-        "up": 937,
+        "up": 936,
         "down": 402
       },
       {
         "date": "2026-08-24",
-        "up": 891,
+        "up": 890,
         "down": 435
       },
       {
         "date": "2026-08-25",
-        "up": 927,
+        "up": 926,
         "down": 402
       },
       {
         "date": "2026-08-26",
-        "up": 911,
+        "up": 910,
         "down": 406
       },
       {
         "date": "2026-08-27",
-        "up": 916,
+        "up": 915,
         "down": 401
       },
       {
         "date": "2026-08-28",
-        "up": 852,
+        "up": 851,
         "down": 440
       },
       {
         "date": "2026-08-31",
-        "up": 830,
+        "up": 829,
         "down": 452
       },
       {
         "date": "2026-09-01",
-        "up": 784,
+        "up": 783,
         "down": 478
       },
       {
         "date": "2026-09-02",
-        "up": 841,
+        "up": 839,
         "down": 452
       },
       {
         "date": "2026-09-03",
-        "up": 866,
+        "up": 865,
         "down": 438
       },
       {
         "date": "2026-09-04",
-        "up": 837,
+        "up": 836,
         "down": 412
       },
       {
         "date": "2026-09-08",
-        "up": 797,
+        "up": 796,
         "down": 406
       },
       {
         "date": "2026-09-09",
-        "up": 729,
+        "up": 728,
         "down": 444
       },
       {
         "date": "2026-09-10",
-        "up": 673,
+        "up": 672,
         "down": 499
       },
       {
         "date": "2026-09-11",
-        "up": 692,
+        "up": 691,
         "down": 473
       },
       {
         "date": "2026-09-14",
-        "up": 654,
+        "up": 653,
         "down": 504
       },
       {
         "date": "2026-09-15",
-        "up": 624,
+        "up": 623,
         "down": 546
       },
       {
         "date": "2026-09-16",
-        "up": 595,
+        "up": 594,
         "down": 561
       },
       {
         "date": "2026-09-17",
-        "up": 633,
+        "up": 632,
         "down": 528
       },
       {
         "date": "2026-09-18",
-        "up": 605,
+        "up": 604,
         "down": 544
       },
       {
         "date": "2026-09-21",
-        "up": 623,
+        "up": 622,
         "down": 503
       },
       {
         "date": "2026-09-22",
-        "up": 646,
+        "up": 645,
         "down": 484
       },
       {
         "date": "2026-09-23",
-        "up": 571,
+        "up": 570,
         "down": 547
       },
       {
         "date": "2026-09-24",
-        "up": 550,
+        "up": 549,
         "down": 579
       },
       {
         "date": "2026-09-25",
-        "up": 536,
+        "up": 535,
         "down": 562
       },
       {
         "date": "2026-09-28",
-        "up": 466,
+        "up": 465,
         "down": 592
       },
       {
         "date": "2026-09-29",
-        "up": 463,
+        "up": 462,
         "down": 612
       },
       {
         "date": "2026-09-30",
-        "up": 449,
+        "up": 448,
         "down": 623
       },
       {
         "date": "2026-10-01",
-        "up": 456,
+        "up": 455,
         "down": 604
       },
       {
         "date": "2026-10-02",
-        "up": 487,
+        "up": 486,
         "down": 581
       },
       {
         "date": "2026-10-05",
-        "up": 497,
+        "up": 496,
         "down": 567
       },
       {
         "date": "2026-10-06",
-        "up": 499,
+        "up": 498,
         "down": 541
       },
       {
         "date": "2026-10-07",
-        "up": 458,
+        "up": 457,
         "down": 601
       },
       {
         "date": "2026-10-08",
-        "up": 440,
+        "up": 439,
         "down": 602
       },
       {
         "date": "2026-10-09",
-        "up": 458,
+        "up": 457,
         "down": 584
       },
       {
         "date": "2026-10-12",
-        "up": 444,
+        "up": 443,
         "down": 611
       },
       {
         "date": "2026-10-13",
-        "up": 442,
+        "up": 441,
         "down": 639
       },
       {
         "date": "2026-10-14",
-        "up": 389,
+        "up": 388,
         "down": 702
       },
       {
         "date": "2026-10-15",
-        "up": 429,
+        "up": 428,
         "down": 639
       },
       {
         "date": "2026-10-16",
-        "up": 386,
+        "up": 385,
         "down": 708
       },
       {
         "date": "2026-10-19",
-        "up": 396,
+        "up": 395,
         "down": 682
       },
       {
         "date": "2026-10-20",
-        "up": 444,
+        "up": 443,
         "down": 649
       },
       {
         "date": "2026-10-21",
-        "up": 460,
+        "up": 459,
         "down": 620
       },
       {
         "date": "2026-10-22",
-        "up": 444,
+        "up": 443,
         "down": 644
       },
       {
         "date": "2026-10-23",
-        "up": 431,
+        "up": 429,
         "down": 669
       },
       {
         "date": "2026-10-26",
-        "up": 427,
+        "up": 425,
         "down": 665
       },
       {
         "date": "2026-10-27",
-        "up": 445,
+        "up": 443,
         "down": 599
       },
       {
         "date": "2026-10-28",
-        "up": 474,
+        "up": 472,
         "down": 570
       },
       {
         "date": "2026-10-29",
-        "up": 468,
+        "up": 466,
         "down": 551
       },
       {
         "date": "2026-10-30",
-        "up": 438,
+        "up": 436,
         "down": 642
       },
       {
         "date": "2026-11-02",
-        "up": 415,
+        "up": 414,
         "down": 647
       },
       {
         "date": "2026-11-03",
-        "up": 420,
+        "up": 419,
         "down": 623
       },
       {
         "date": "2026-11-04",
-        "up": 559,
+        "up": 558,
         "down": 573
       },
       {
         "date": "2026-11-05",
-        "up": 422,
-        "down": 710
+        "up": 421,
+        "down": 709
       },
       {
         "date": "2026-11-06",
-        "up": 446,
+        "up": 445,
         "down": 684
       },
       {
         "date": "2026-11-09",
         "up": 599,
-        "down": 580
+        "down": 579
       },
       {
         "date": "2026-11-10",
@@ -2585,74 +2575,74 @@
       {
         "date": "2026-11-17",
         "up": 403,
-        "down": 720
+        "down": 719
       },
       {
         "date": "2026-11-18",
         "up": 424,
-        "down": 716
+        "down": 715
       },
       {
         "date": "2026-11-19",
         "up": 349,
-        "down": 776
+        "down": 775
       },
       {
         "date": "2026-11-20",
         "up": 279,
-        "down": 903
+        "down": 902
       },
       {
         "date": "2026-11-23",
         "up": 368,
-        "down": 772
+        "down": 771
       },
       {
         "date": "2026-11-24",
         "up": 420,
-        "down": 741
+        "down": 740
       },
       {
         "date": "2026-11-25",
         "up": 449,
-        "down": 712
+        "down": 711
       },
       {
         "date": "2026-11-27",
         "up": 534,
-        "down": 646
+        "down": 645
+      },
+      {
+        "date": "2026-11-30",
+        "up": 550,
+        "down": 624
+      },
+      {
+        "date": "2026-12-01",
+        "up": 632,
+        "down": 585
       }
     ],
     "fast_breadth": [
       {
-        "date": "2026-07-23",
-        "bull": 961,
-        "bear": 828
-      },
-      {
-        "date": "2026-07-24",
-        "bull": 975,
-        "bear": 805
-      },
-      {
         "date": "2026-07-27",
         "bull": 1074,
-        "bear": 734
+        "bear": 733
       },
       {
         "date": "2026-07-28",
         "bull": 1142,
-        "bear": 726
+        "bear": 725
       },
       {
         "date": "2026-07-29",
         "bull": 1038,
-        "bear": 822
+        "bear": 821
       },
       {
         "date": "2026-07-30",
         "bull": 1077,
-        "bear": 755
+        "bear": 754
       },
       {
         "date": "2026-07-31",
@@ -2686,167 +2676,167 @@
       },
       {
         "date": "2026-08-10",
-        "bull": 1287,
+        "bull": 1285,
         "bear": 635
       },
       {
         "date": "2026-08-11",
-        "bull": 1266,
+        "bull": 1264,
         "bear": 639
       },
       {
         "date": "2026-08-12",
-        "bull": 1283,
+        "bull": 1281,
         "bear": 618
       },
       {
         "date": "2026-08-13",
-        "bull": 1262,
+        "bull": 1260,
         "bear": 597
       },
       {
         "date": "2026-08-14",
-        "bull": 1276,
+        "bull": 1274,
         "bear": 555
       },
       {
         "date": "2026-08-17",
-        "bull": 1221,
+        "bull": 1219,
         "bear": 594
       },
       {
         "date": "2026-08-18",
-        "bull": 1125,
+        "bull": 1123,
         "bear": 654
       },
       {
         "date": "2026-08-19",
-        "bull": 1189,
+        "bull": 1187,
         "bear": 615
       },
       {
         "date": "2026-08-20",
-        "bull": 1102,
+        "bull": 1100,
         "bear": 729
       },
       {
         "date": "2026-08-21",
-        "bull": 1169,
+        "bull": 1167,
         "bear": 645
       },
       {
         "date": "2026-08-24",
-        "bull": 1103,
+        "bull": 1101,
         "bear": 729
       },
       {
         "date": "2026-08-25",
-        "bull": 1114,
+        "bull": 1112,
         "bear": 658
       },
       {
         "date": "2026-08-26",
-        "bull": 1076,
+        "bull": 1075,
         "bear": 650
       },
       {
         "date": "2026-08-27",
-        "bull": 1101,
+        "bull": 1099,
         "bear": 634
       },
       {
         "date": "2026-08-28",
-        "bull": 1018,
+        "bull": 1016,
         "bear": 719
       },
       {
         "date": "2026-08-31",
-        "bull": 985,
+        "bull": 983,
         "bear": 767
       },
       {
         "date": "2026-09-01",
-        "bull": 911,
+        "bull": 909,
         "bear": 877
       },
       {
         "date": "2026-09-02",
-        "bull": 984,
+        "bull": 982,
         "bear": 797
       },
       {
         "date": "2026-09-03",
-        "bull": 1020,
+        "bull": 1018,
         "bear": 754
       },
       {
         "date": "2026-09-04",
-        "bull": 1011,
+        "bull": 1009,
         "bear": 733
       },
       {
         "date": "2026-09-08",
-        "bull": 949,
+        "bull": 947,
         "bear": 795
       },
       {
         "date": "2026-09-09",
-        "bull": 841,
+        "bull": 839,
         "bear": 942
       },
       {
         "date": "2026-09-10",
-        "bull": 712,
+        "bull": 710,
         "bear": 1083
       },
       {
         "date": "2026-09-11",
-        "bull": 725,
+        "bull": 724,
         "bear": 999
       },
       {
         "date": "2026-09-14",
-        "bull": 686,
+        "bull": 685,
         "bear": 1041
       },
       {
         "date": "2026-09-15",
-        "bull": 657,
+        "bull": 655,
         "bear": 1106
       },
       {
         "date": "2026-09-16",
-        "bull": 560,
+        "bull": 559,
         "bear": 1124
       },
       {
         "date": "2026-09-17",
-        "bull": 613,
+        "bull": 612,
         "bear": 1052
       },
       {
         "date": "2026-09-18",
-        "bull": 548,
+        "bull": 547,
         "bear": 1099
       },
       {
         "date": "2026-09-21",
-        "bull": 556,
+        "bull": 555,
         "bear": 1051
       },
       {
         "date": "2026-09-22",
-        "bull": 584,
+        "bull": 583,
         "bear": 966
       },
       {
         "date": "2026-09-23",
-        "bull": 480,
+        "bull": 479,
         "bear": 1081
       },
       {
         "date": "2026-09-24",
-        "bull": 432,
+        "bull": 431,
         "bear": 1143
       },
       {
@@ -2857,27 +2847,27 @@
       {
         "date": "2026-09-28",
         "bull": 393,
-        "bear": 1182
+        "bear": 1181
       },
       {
         "date": "2026-09-29",
         "bull": 388,
-        "bear": 1215
+        "bear": 1214
       },
       {
         "date": "2026-09-30",
         "bull": 378,
-        "bear": 1268
+        "bear": 1267
       },
       {
         "date": "2026-10-01",
         "bull": 404,
-        "bear": 1238
+        "bear": 1237
       },
       {
         "date": "2026-10-02",
         "bull": 449,
-        "bear": 1171
+        "bear": 1170
       },
       {
         "date": "2026-10-05",
@@ -2931,7 +2921,7 @@
       },
       {
         "date": "2026-10-19",
-        "bull": 466,
+        "bull": 465,
         "bear": 1042
       },
       {
@@ -2941,156 +2931,152 @@
       },
       {
         "date": "2026-10-21",
-        "bull": 639,
+        "bull": 638,
         "bear": 915
       },
       {
         "date": "2026-10-22",
-        "bull": 752,
+        "bull": 751,
         "bear": 939
       },
       {
         "date": "2026-10-23",
-        "bull": 690,
+        "bull": 689,
         "bear": 914
       },
       {
         "date": "2026-10-26",
-        "bull": 685,
+        "bull": 684,
         "bear": 877
       },
       {
         "date": "2026-10-27",
-        "bull": 765,
+        "bull": 764,
         "bear": 780
       },
       {
         "date": "2026-10-28",
-        "bull": 871,
+        "bull": 870,
         "bear": 761
       },
       {
         "date": "2026-10-29",
-        "bull": 1009,
+        "bull": 1008,
         "bear": 711
       },
       {
         "date": "2026-10-30",
-        "bull": 898,
+        "bull": 897,
         "bear": 799
       },
       {
         "date": "2026-11-02",
-        "bull": 968,
+        "bull": 967,
         "bear": 802
       },
       {
         "date": "2026-11-03",
-        "bull": 936,
-        "bear": 795
+        "bull": 935,
+        "bear": 794
       },
       {
         "date": "2026-11-04",
         "bull": 1187,
-        "bear": 768
+        "bear": 767
       },
       {
         "date": "2026-11-05",
         "bull": 947,
-        "bear": 995
+        "bear": 994
       },
       {
         "date": "2026-11-06",
         "bull": 1015,
-        "bear": 969
+        "bear": 968
       },
       {
         "date": "2026-11-09",
         "bull": 1359,
-        "bear": 808
+        "bear": 807
       },
       {
         "date": "2026-11-10",
         "bull": 1289,
-        "bear": 831
+        "bear": 830
       },
       {
         "date": "2026-11-11",
         "bull": 1358,
-        "bear": 775
+        "bear": 774
       },
       {
         "date": "2026-11-12",
         "bull": 1195,
-        "bear": 855
+        "bear": 854
       },
       {
         "date": "2026-11-13",
         "bull": 1174,
-        "bear": 851
+        "bear": 850
       },
       {
         "date": "2026-11-16",
         "bull": 994,
-        "bear": 988
+        "bear": 987
       },
       {
         "date": "2026-11-17",
         "bull": 872,
-        "bear": 1063
+        "bear": 1062
       },
       {
         "date": "2026-11-18",
         "bull": 889,
-        "bear": 1070
+        "bear": 1069
       },
       {
         "date": "2026-11-19",
         "bull": 736,
-        "bear": 1212
+        "bear": 1211
       },
       {
         "date": "2026-11-20",
         "bull": 580,
-        "bear": 1412
+        "bear": 1411
       },
       {
         "date": "2026-11-23",
         "bull": 820,
-        "bear": 1180
+        "bear": 1179
       },
       {
         "date": "2026-11-24",
         "bull": 819,
-        "bear": 1112
+        "bear": 1111
       },
       {
         "date": "2026-11-25",
         "bull": 899,
-        "bear": 1060
+        "bear": 1059
       },
       {
         "date": "2026-11-27",
         "bull": 1097,
-        "bear": 936
+        "bear": 935
+      },
+      {
+        "date": "2026-11-30",
+        "bull": 1136,
+        "bear": 928
+      },
+      {
+        "date": "2026-12-01",
+        "bull": 1235,
+        "bear": 849
       }
     ]
   },
   "ten_day_ratio_history": [
-    {
-      "date": "2026-07-23",
-      "up_total": 566,
-      "down_total": 710,
-      "ratio": 0.797,
-      "infinite": false
-    },
-    {
-      "date": "2026-07-24",
-      "up_total": 598,
-      "down_total": 768,
-      "ratio": 0.779,
-      "infinite": false
-    },
     {
       "date": "2026-07-27",
       "up_total": 672,
@@ -3163,72 +3149,72 @@
     },
     {
       "date": "2026-08-10",
-      "up_total": 1206,
+      "up_total": 1204,
       "down_total": 804,
-      "ratio": 1.5,
+      "ratio": 1.498,
       "infinite": false
     },
     {
       "date": "2026-08-11",
-      "up_total": 1135,
+      "up_total": 1133,
       "down_total": 725,
-      "ratio": 1.566,
+      "ratio": 1.563,
       "infinite": false
     },
     {
       "date": "2026-08-12",
-      "up_total": 1155,
+      "up_total": 1153,
       "down_total": 569,
-      "ratio": 2.03,
+      "ratio": 2.026,
       "infinite": false
     },
     {
       "date": "2026-08-13",
-      "up_total": 1122,
+      "up_total": 1120,
       "down_total": 539,
-      "ratio": 2.082,
+      "ratio": 2.078,
       "infinite": false
     },
     {
       "date": "2026-08-14",
-      "up_total": 1137,
+      "up_total": 1135,
       "down_total": 506,
-      "ratio": 2.247,
+      "ratio": 2.243,
       "infinite": false
     },
     {
       "date": "2026-08-17",
-      "up_total": 1017,
+      "up_total": 1015,
       "down_total": 550,
-      "ratio": 1.849,
+      "ratio": 1.845,
       "infinite": false
     },
     {
       "date": "2026-08-18",
-      "up_total": 816,
+      "up_total": 814,
       "down_total": 643,
-      "ratio": 1.269,
+      "ratio": 1.266,
       "infinite": false
     },
     {
       "date": "2026-08-19",
-      "up_total": 915,
+      "up_total": 913,
       "down_total": 609,
-      "ratio": 1.502,
+      "ratio": 1.499,
       "infinite": false
     },
     {
       "date": "2026-08-20",
-      "up_total": 856,
+      "up_total": 854,
       "down_total": 577,
-      "ratio": 1.484,
+      "ratio": 1.48,
       "infinite": false
     },
     {
       "date": "2026-08-21",
-      "up_total": 765,
+      "up_total": 763,
       "down_total": 546,
-      "ratio": 1.401,
+      "ratio": 1.397,
       "infinite": false
     },
     {
@@ -3282,128 +3268,128 @@
     },
     {
       "date": "2026-09-02",
-      "up_total": 498,
+      "up_total": 497,
       "down_total": 474,
-      "ratio": 1.051,
+      "ratio": 1.049,
       "infinite": false
     },
     {
       "date": "2026-09-03",
-      "up_total": 541,
+      "up_total": 540,
       "down_total": 418,
-      "ratio": 1.294,
+      "ratio": 1.292,
       "infinite": false
     },
     {
       "date": "2026-09-04",
-      "up_total": 501,
+      "up_total": 500,
       "down_total": 433,
-      "ratio": 1.157,
+      "ratio": 1.155,
       "infinite": false
     },
     {
       "date": "2026-09-08",
-      "up_total": 569,
+      "up_total": 568,
       "down_total": 476,
-      "ratio": 1.195,
+      "ratio": 1.193,
       "infinite": false
     },
     {
       "date": "2026-09-09",
-      "up_total": 520,
+      "up_total": 519,
       "down_total": 557,
-      "ratio": 0.934,
+      "ratio": 0.932,
       "infinite": false
     },
     {
       "date": "2026-09-10",
-      "up_total": 513,
+      "up_total": 512,
       "down_total": 611,
-      "ratio": 0.84,
+      "ratio": 0.838,
       "infinite": false
     },
     {
       "date": "2026-09-11",
-      "up_total": 466,
+      "up_total": 465,
       "down_total": 605,
-      "ratio": 0.77,
+      "ratio": 0.769,
       "infinite": false
     },
     {
       "date": "2026-09-14",
-      "up_total": 540,
+      "up_total": 539,
       "down_total": 616,
-      "ratio": 0.877,
+      "ratio": 0.875,
       "infinite": false
     },
     {
       "date": "2026-09-15",
-      "up_total": 553,
+      "up_total": 551,
       "down_total": 681,
-      "ratio": 0.812,
+      "ratio": 0.809,
       "infinite": false
     },
     {
       "date": "2026-09-16",
-      "up_total": 567,
+      "up_total": 565,
       "down_total": 651,
-      "ratio": 0.871,
+      "ratio": 0.868,
       "infinite": false
     },
     {
       "date": "2026-09-17",
-      "up_total": 610,
+      "up_total": 609,
       "down_total": 650,
-      "ratio": 0.938,
+      "ratio": 0.937,
       "infinite": false
     },
     {
       "date": "2026-09-18",
-      "up_total": 580,
+      "up_total": 579,
       "down_total": 684,
-      "ratio": 0.848,
+      "ratio": 0.846,
       "infinite": false
     },
     {
       "date": "2026-09-21",
-      "up_total": 625,
+      "up_total": 624,
       "down_total": 676,
-      "ratio": 0.925,
+      "ratio": 0.923,
       "infinite": false
     },
     {
       "date": "2026-09-22",
-      "up_total": 605,
+      "up_total": 604,
       "down_total": 623,
-      "ratio": 0.971,
+      "ratio": 0.97,
       "infinite": false
     },
     {
       "date": "2026-09-23",
-      "up_total": 589,
+      "up_total": 588,
       "down_total": 656,
-      "ratio": 0.898,
+      "ratio": 0.896,
       "infinite": false
     },
     {
       "date": "2026-09-24",
-      "up_total": 609,
+      "up_total": 608,
       "down_total": 647,
-      "ratio": 0.941,
+      "ratio": 0.94,
       "infinite": false
     },
     {
       "date": "2026-09-25",
-      "up_total": 585,
+      "up_total": 584,
       "down_total": 652,
-      "ratio": 0.897,
+      "ratio": 0.896,
       "infinite": false
     },
     {
       "date": "2026-09-28",
-      "up_total": 520,
+      "up_total": 519,
       "down_total": 614,
-      "ratio": 0.847,
+      "ratio": 0.845,
       "infinite": false
     },
     {
@@ -3506,72 +3492,72 @@
     },
     {
       "date": "2026-10-19",
-      "up_total": 537,
+      "up_total": 536,
       "down_total": 784,
-      "ratio": 0.685,
+      "ratio": 0.684,
       "infinite": false
     },
     {
       "date": "2026-10-20",
-      "up_total": 585,
+      "up_total": 584,
       "down_total": 750,
-      "ratio": 0.78,
+      "ratio": 0.779,
       "infinite": false
     },
     {
       "date": "2026-10-21",
-      "up_total": 635,
+      "up_total": 634,
       "down_total": 703,
-      "ratio": 0.903,
+      "ratio": 0.902,
       "infinite": false
     },
     {
       "date": "2026-10-22",
-      "up_total": 743,
+      "up_total": 742,
       "down_total": 819,
-      "ratio": 0.907,
+      "ratio": 0.906,
       "infinite": false
     },
     {
       "date": "2026-10-23",
-      "up_total": 715,
+      "up_total": 714,
       "down_total": 840,
-      "ratio": 0.851,
+      "ratio": 0.85,
       "infinite": false
     },
     {
       "date": "2026-10-26",
-      "up_total": 747,
+      "up_total": 746,
       "down_total": 817,
-      "ratio": 0.914,
+      "ratio": 0.913,
       "infinite": false
     },
     {
       "date": "2026-10-27",
-      "up_total": 888,
+      "up_total": 887,
       "down_total": 776,
-      "ratio": 1.144,
+      "ratio": 1.143,
       "infinite": false
     },
     {
       "date": "2026-10-28",
-      "up_total": 985,
+      "up_total": 984,
       "down_total": 597,
-      "ratio": 1.65,
+      "ratio": 1.648,
       "infinite": false
     },
     {
       "date": "2026-10-29",
-      "up_total": 881,
+      "up_total": 880,
       "down_total": 620,
-      "ratio": 1.421,
+      "ratio": 1.419,
       "infinite": false
     },
     {
       "date": "2026-10-30",
-      "up_total": 903,
+      "up_total": 902,
       "down_total": 751,
-      "ratio": 1.202,
+      "ratio": 1.201,
       "infinite": false
     },
     {
@@ -3705,6 +3691,20 @@
       "up_total": 597,
       "down_total": 1004,
       "ratio": 0.595,
+      "infinite": false
+    },
+    {
+      "date": "2026-11-30",
+      "up_total": 690,
+      "down_total": 1014,
+      "ratio": 0.68,
+      "infinite": false
+    },
+    {
+      "date": "2026-12-01",
+      "up_total": 684,
+      "down_total": 824,
+      "ratio": 0.83,
       "infinite": false
     }
   ],
