@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-05T08:55:48.108522+00:00",
+  "generated_at_utc": "2026-12-06T08:42:49.874722+00:00",
   "as_of_market_date": "2026-12-04",
   "source": "Alpaca IEX",
   "universe": {
@@ -23,7 +23,7 @@
   },
   "current": {
     "date": "2026-12-04",
-    "coverage": 5446,
+    "coverage": 5447,
     "eligible": 2700,
     "up_4": 24,
     "down_4": 75,
