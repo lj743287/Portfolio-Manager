@@ -1,9 +1,9 @@
 {
   "scan_id": "orb",
   "label": "ORB Continuation",
-  "generated_utc": "2026-12-05T03:43:13Z",
+  "generated_utc": "2026-12-08T07:48:16Z",
   "status": "ok",
-  "count": 59,
+  "count": 65,
   "columns": [
     "adr",
     "runup",
@@ -22,201 +22,201 @@
       "runup_max": 1000.0,
       "liquidity_filter": false
     },
-    "universe": 5729
+    "universe": 5725
   },
   "rows": [
     {
       "symbol": "ENOV",
       "exchange": "",
-      "close": 28.11,
+      "close": 28.27,
       "extra": {
-        "adr": 3.6,
+        "adr": 3.53,
         "runup": 77.2,
-        "base_depth": 14.1,
-        "ext10": 1.7,
-        "dvolM": 1.7,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "GPK",
-      "exchange": "",
-      "close": 11.3,
-      "extra": {
-        "adr": 3.68,
-        "runup": 49.4,
-        "base_depth": 16.9,
-        "ext10": 0.0,
-        "dvolM": 3.9,
+        "base_depth": 12.6,
+        "ext10": 1.2,
+        "dvolM": 1.6,
         "trend200": "yes"
       }
     },
     {
       "symbol": "IRON",
       "exchange": "",
-      "close": 86.68,
+      "close": 86.22,
       "extra": {
-        "adr": 3.68,
+        "adr": 3.67,
         "runup": 64.3,
-        "base_depth": 17.9,
-        "ext10": 0.6,
-        "dvolM": 3.6,
+        "base_depth": 16.6,
+        "ext10": -1.2,
+        "dvolM": 3.5,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "GPK",
+      "exchange": "",
+      "close": 11.48,
+      "extra": {
+        "adr": 3.69,
+        "runup": 49.4,
+        "base_depth": 16.0,
+        "ext10": 0.4,
+        "dvolM": 3.8,
         "trend200": "yes"
       }
     },
     {
       "symbol": "LUXE",
       "exchange": "",
-      "close": 10.49,
+      "close": 10.42,
       "extra": {
-        "adr": 3.77,
-        "runup": 65.8,
-        "base_depth": 12.8,
-        "ext10": -3.6,
+        "adr": 3.73,
+        "runup": 63.1,
+        "base_depth": 9.5,
+        "ext10": -4.2,
         "dvolM": 0.2,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "ENR",
+      "symbol": "IMVT",
       "exchange": "",
-      "close": 27.38,
+      "close": 37.48,
       "extra": {
-        "adr": 3.86,
-        "runup": 48.4,
-        "base_depth": 7.5,
-        "ext10": -2.7,
-        "dvolM": 1.8,
+        "adr": 3.77,
+        "runup": 50.3,
+        "base_depth": 17.2,
+        "ext10": 1.1,
+        "dvolM": 2.5,
         "trend200": "yes"
       }
     },
     {
       "symbol": "TGLS",
       "exchange": "",
-      "close": 55.93,
+      "close": 55.71,
       "extra": {
-        "adr": 3.93,
+        "adr": 3.78,
         "runup": 74.1,
-        "base_depth": 21.9,
-        "ext10": 1.9,
+        "base_depth": 19.2,
+        "ext10": 0.1,
         "dvolM": 2.4,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "TREE",
-      "exchange": "",
-      "close": 38.21,
-      "extra": {
-        "adr": 3.94,
-        "runup": 70.2,
-        "base_depth": 14.6,
-        "ext10": 1.6,
-        "dvolM": 0.9,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "VFC",
-      "exchange": "",
-      "close": 19.48,
-      "extra": {
-        "adr": 3.95,
-        "runup": 77.3,
-        "base_depth": 14.1,
-        "ext10": -4.9,
-        "dvolM": 14.4,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "TRUP",
-      "exchange": "",
-      "close": 38.17,
-      "extra": {
-        "adr": 3.97,
-        "runup": 77.3,
-        "base_depth": 12.3,
-        "ext10": 3.3,
-        "dvolM": 0.9,
         "trend200": "yes"
       }
     },
     {
       "symbol": "TBI",
       "exchange": "",
-      "close": 11.63,
+      "close": 11.62,
       "extra": {
-        "adr": 3.99,
+        "adr": 3.8,
         "runup": 50.8,
-        "base_depth": 8.8,
-        "ext10": 0.9,
+        "base_depth": 8.1,
+        "ext10": 0.3,
         "dvolM": 0.2,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "NCLH",
+      "symbol": "TLN",
       "exchange": "",
-      "close": 18.62,
+      "close": 368.73,
       "extra": {
-        "adr": 4.02,
-        "runup": 43.6,
-        "base_depth": 18.7,
-        "ext10": 4.9,
-        "dvolM": 17.6,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "PRCH",
-      "exchange": "",
-      "close": 21.71,
-      "extra": {
-        "adr": 4.05,
-        "runup": 46.1,
-        "base_depth": 13.2,
-        "ext10": 0.4,
-        "dvolM": 1.7,
+        "adr": 3.96,
+        "runup": 43.1,
+        "base_depth": 17.6,
+        "ext10": -0.6,
+        "dvolM": 23.7,
         "trend200": "yes"
       }
     },
     {
       "symbol": "RKT",
       "exchange": "",
-      "close": 15.21,
+      "close": 15.13,
       "extra": {
-        "adr": 4.09,
+        "adr": 3.97,
         "runup": 57.4,
-        "base_depth": 17.9,
-        "ext10": 3.1,
-        "dvolM": 43.2,
+        "base_depth": 15.7,
+        "ext10": 1.6,
+        "dvolM": 42.2,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "AXGN",
+      "symbol": "PVLA",
       "exchange": "",
-      "close": 63.32,
+      "close": 156.73,
       "extra": {
-        "adr": 4.21,
-        "runup": 88.4,
-        "base_depth": 15.1,
-        "ext10": 4.1,
-        "dvolM": 5.5,
+        "adr": 4.04,
+        "runup": 43.1,
+        "base_depth": 13.8,
+        "ext10": -2.8,
+        "dvolM": 2.0,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "EXTR",
+      "exchange": "",
+      "close": 27.97,
+      "extra": {
+        "adr": 4.05,
+        "runup": 42.5,
+        "base_depth": 20.5,
+        "ext10": 4.9,
+        "dvolM": 2.1,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "NCLH",
+      "exchange": "",
+      "close": 18.25,
+      "extra": {
+        "adr": 4.06,
+        "runup": 43.6,
+        "base_depth": 16.7,
+        "ext10": 1.5,
+        "dvolM": 17.2,
         "trend200": "yes"
       }
     },
     {
       "symbol": "CODI",
       "exchange": "",
-      "close": 14.4,
+      "close": 14.1,
       "extra": {
-        "adr": 4.26,
+        "adr": 4.09,
         "runup": 53.1,
-        "base_depth": 22.0,
-        "ext10": 4.0,
+        "base_depth": 18.7,
+        "ext10": 0.3,
         "dvolM": 0.5,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "PRCH",
+      "exchange": "",
+      "close": 21.7,
+      "extra": {
+        "adr": 4.09,
+        "runup": 46.1,
+        "base_depth": 9.7,
+        "ext10": -0.5,
+        "dvolM": 1.7,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "AXGN",
+      "exchange": "",
+      "close": 63.02,
+      "extra": {
+        "adr": 4.11,
+        "runup": 88.4,
+        "base_depth": 12.9,
+        "ext10": 2.4,
+        "dvolM": 5.6,
         "trend200": "yes"
       }
     },
@@ -234,313 +234,287 @@
       }
     },
     {
-      "symbol": "GLOB",
+      "symbol": "TMDX",
       "exchange": "",
-      "close": 47.41,
+      "close": 94.57,
       "extra": {
-        "adr": 4.43,
-        "runup": 56.2,
-        "base_depth": 24.7,
-        "ext10": -0.7,
-        "dvolM": 3.7,
+        "adr": 4.31,
+        "runup": 52.8,
+        "base_depth": 10.9,
+        "ext10": -0.9,
+        "dvolM": 4.7,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "ALGT",
+      "symbol": "GDYN",
       "exchange": "",
-      "close": 92.56,
+      "close": 14.88,
       "extra": {
-        "adr": 4.53,
-        "runup": 50.2,
-        "base_depth": 10.7,
-        "ext10": -2.4,
-        "dvolM": 3.3,
+        "adr": 4.32,
+        "runup": 104.7,
+        "base_depth": 15.5,
+        "ext10": 3.7,
+        "dvolM": 1.5,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "JRSH",
+      "symbol": "MIR",
       "exchange": "",
-      "close": 7.42,
+      "close": 18.61,
       "extra": {
-        "adr": 4.53,
-        "runup": 53.1,
-        "base_depth": 8.1,
-        "ext10": 1.3,
-        "dvolM": 0.0,
+        "adr": 4.39,
+        "runup": 41.1,
+        "base_depth": 18.2,
+        "ext10": 2.7,
+        "dvolM": 6.6,
         "trend200": "yes"
       }
     },
     {
       "symbol": "CNXC",
       "exchange": "",
-      "close": 32.44,
+      "close": 32.93,
       "extra": {
-        "adr": 4.56,
+        "adr": 4.45,
         "runup": 58.5,
-        "base_depth": 20.7,
-        "ext10": -0.3,
-        "dvolM": 1.2,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "ELVN",
-      "exchange": "",
-      "close": 53.85,
-      "extra": {
-        "adr": 4.62,
-        "runup": 47.2,
-        "base_depth": 16.1,
-        "ext10": 5.5,
-        "dvolM": 3.0,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "ACOG",
-      "exchange": "",
-      "close": 10.03,
-      "extra": {
-        "adr": 4.67,
-        "runup": 41.1,
-        "base_depth": 20.7,
-        "ext10": 1.1,
-        "dvolM": 0.1,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "TDOC",
-      "exchange": "",
-      "close": 7.84,
-      "extra": {
-        "adr": 4.72,
-        "runup": 50.9,
-        "base_depth": 13.9,
-        "ext10": 1.5,
-        "dvolM": 2.1,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "TBCH",
-      "exchange": "",
-      "close": 15.72,
-      "extra": {
-        "adr": 4.73,
-        "runup": 47.6,
-        "base_depth": 17.8,
-        "ext10": -3.2,
-        "dvolM": 0.3,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "AZTA",
-      "exchange": "",
-      "close": 49.47,
-      "extra": {
-        "adr": 4.89,
-        "runup": 69.0,
-        "base_depth": 13.6,
-        "ext10": 2.7,
-        "dvolM": 2.8,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "TMDX",
-      "exchange": "",
-      "close": 98.36,
-      "extra": {
-        "adr": 4.89,
-        "runup": 52.8,
-        "base_depth": 14.9,
-        "ext10": 4.1,
-        "dvolM": 5.6,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "FENC",
-      "exchange": "",
-      "close": 14.76,
-      "extra": {
-        "adr": 4.92,
-        "runup": 64.7,
-        "base_depth": 17.9,
-        "ext10": 5.0,
-        "dvolM": 0.3,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "ANF",
-      "exchange": "",
-      "close": 184.18,
-      "extra": {
-        "adr": 4.93,
-        "runup": 47.6,
-        "base_depth": 29.4,
-        "ext10": 6.2,
-        "dvolM": 13.6,
+        "base_depth": 18.4,
+        "ext10": 0.1,
+        "dvolM": 1.1,
         "trend200": "yes"
       }
     },
     {
       "symbol": "CTKB",
       "exchange": "",
-      "close": 6.72,
+      "close": 6.69,
       "extra": {
-        "adr": 4.93,
-        "runup": 52.4,
-        "base_depth": 12.3,
-        "ext10": 2.7,
+        "adr": 4.54,
+        "runup": 49.6,
+        "base_depth": 11.7,
+        "ext10": 1.3,
         "dvolM": 0.8,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "MAZE",
+      "symbol": "GLOB",
       "exchange": "",
-      "close": 35.75,
+      "close": 46.11,
       "extra": {
-        "adr": 4.94,
-        "runup": 70.5,
-        "base_depth": 17.0,
-        "ext10": 0.7,
-        "dvolM": 1.7,
+        "adr": 4.54,
+        "runup": 56.2,
+        "base_depth": 19.7,
+        "ext10": -4.4,
+        "dvolM": 3.6,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "XNCR",
+      "exchange": "",
+      "close": 38.66,
+      "extra": {
+        "adr": 4.55,
+        "runup": 95.4,
+        "base_depth": 20.6,
+        "ext10": -2.1,
+        "dvolM": 2.1,
         "trend200": "yes"
       }
     },
     {
       "symbol": "PAR",
       "exchange": "",
-      "close": 24.3,
+      "close": 24.02,
       "extra": {
-        "adr": 4.97,
+        "adr": 4.65,
         "runup": 89.2,
-        "base_depth": 17.9,
-        "ext10": 3.5,
-        "dvolM": 1.3,
+        "base_depth": 17.1,
+        "ext10": 0.8,
+        "dvolM": 1.1,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "STOK",
+      "symbol": "CMCO",
       "exchange": "",
-      "close": 36.56,
+      "close": 19.7,
       "extra": {
-        "adr": 4.97,
-        "runup": 74.4,
-        "base_depth": 31.8,
-        "ext10": 5.7,
-        "dvolM": 1.6,
+        "adr": 4.68,
+        "runup": 62.3,
+        "base_depth": 22.8,
+        "ext10": -1.6,
+        "dvolM": 0.5,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "RSKD",
+      "symbol": "SRZN",
       "exchange": "",
-      "close": 10.34,
+      "close": 33.78,
       "extra": {
-        "adr": 5.0,
-        "runup": 79.9,
-        "base_depth": 13.1,
-        "ext10": 0.5,
-        "dvolM": 2.1,
+        "adr": 4.69,
+        "runup": 119.8,
+        "base_depth": 18.1,
+        "ext10": 3.4,
+        "dvolM": 0.4,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "YOU",
+      "symbol": "AZTA",
       "exchange": "",
-      "close": 56.45,
+      "close": 48.74,
       "extra": {
-        "adr": 5.07,
-        "runup": 57.0,
-        "base_depth": 16.0,
-        "ext10": 2.6,
-        "dvolM": 3.9,
+        "adr": 4.75,
+        "runup": 68.9,
+        "base_depth": 11.7,
+        "ext10": 0.4,
+        "dvolM": 2.9,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "ANF",
+      "exchange": "",
+      "close": 179.75,
+      "extra": {
+        "adr": 4.86,
+        "runup": 47.6,
+        "base_depth": 28.7,
+        "ext10": 1.2,
+        "dvolM": 13.6,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "MAZE",
+      "exchange": "",
+      "close": 34.52,
+      "extra": {
+        "adr": 4.86,
+        "runup": 70.5,
+        "base_depth": 14.1,
+        "ext10": -3.6,
+        "dvolM": 1.7,
         "trend200": "yes"
       }
     },
     {
       "symbol": "SYRE",
       "exchange": "",
-      "close": 103.39,
+      "close": 102.0,
       "extra": {
-        "adr": 5.11,
+        "adr": 4.88,
         "runup": 41.1,
-        "base_depth": 14.3,
-        "ext10": 1.1,
-        "dvolM": 7.0,
+        "base_depth": 12.6,
+        "ext10": -1.1,
+        "dvolM": 6.9,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "KVYO",
+      "symbol": "RSKD",
       "exchange": "",
-      "close": 23.73,
+      "close": 10.4,
       "extra": {
-        "adr": 5.15,
-        "runup": 70.8,
-        "base_depth": 16.4,
+        "adr": 4.92,
+        "runup": 77.8,
+        "base_depth": 9.2,
         "ext10": 0.3,
-        "dvolM": 9.4,
+        "dvolM": 2.1,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "KSS",
+      "symbol": "FIGS",
       "exchange": "",
-      "close": 26.77,
+      "close": 22.0,
       "extra": {
-        "adr": 5.27,
-        "runup": 77.3,
-        "base_depth": 27.2,
-        "ext10": 3.5,
-        "dvolM": 7.5,
+        "adr": 4.94,
+        "runup": 103.3,
+        "base_depth": 19.9,
+        "ext10": 0.6,
+        "dvolM": 3.2,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "DMAC",
+      "symbol": "STOK",
       "exchange": "",
-      "close": 9.72,
+      "close": 36.68,
       "extra": {
-        "adr": 5.36,
-        "runup": 66.9,
-        "base_depth": 24.7,
-        "ext10": 3.9,
-        "dvolM": 0.1,
+        "adr": 4.98,
+        "runup": 74.4,
+        "base_depth": 29.3,
+        "ext10": 3.1,
+        "dvolM": 1.6,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "NAVN",
+      "exchange": "",
+      "close": 29.23,
+      "extra": {
+        "adr": 5.01,
+        "runup": 62.3,
+        "base_depth": 18.8,
+        "ext10": 2.6,
+        "dvolM": 5.1,
         "trend200": "yes"
       }
     },
     {
       "symbol": "SGMT",
       "exchange": "",
-      "close": 10.45,
+      "close": 10.06,
       "extra": {
-        "adr": 5.38,
+        "adr": 5.16,
         "runup": 45.7,
-        "base_depth": 18.7,
-        "ext10": 2.5,
+        "base_depth": 15.2,
+        "ext10": -2.3,
         "dvolM": 0.6,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "DMRA",
+      "exchange": "",
+      "close": 27.07,
+      "extra": {
+        "adr": 5.17,
+        "runup": 64.0,
+        "base_depth": 19.6,
+        "ext10": 4.3,
+        "dvolM": 0.7,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "EVC",
+      "exchange": "",
+      "close": 9.22,
+      "extra": {
+        "adr": 5.17,
+        "runup": 67.2,
+        "base_depth": 14.2,
+        "ext10": -0.9,
+        "dvolM": 0.8,
         "trend200": "yes"
       }
     },
     {
       "symbol": "TRAX",
       "exchange": "",
-      "close": 49.8,
+      "close": 48.56,
       "extra": {
-        "adr": 5.4,
+        "adr": 5.25,
         "runup": 70.7,
-        "base_depth": 20.3,
-        "ext10": 2.2,
+        "base_depth": 18.4,
+        "ext10": -1.7,
         "dvolM": 2.2,
         "trend200": "n/a"
       }
@@ -548,155 +522,259 @@
     {
       "symbol": "XMTR",
       "exchange": "",
-      "close": 114.62,
+      "close": 112.45,
       "extra": {
-        "adr": 5.49,
-        "runup": 49.6,
+        "adr": 5.31,
+        "runup": 43.1,
         "base_depth": 19.0,
-        "ext10": 3.4,
-        "dvolM": 5.0,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "BLMN",
-      "exchange": "",
-      "close": 11.41,
-      "extra": {
-        "adr": 5.63,
-        "runup": 53.9,
-        "base_depth": 16.8,
-        "ext10": 4.9,
-        "dvolM": 1.5,
+        "ext10": 0.6,
+        "dvolM": 4.7,
         "trend200": "yes"
       }
     },
     {
       "symbol": "GPGI",
       "exchange": "",
-      "close": 15.96,
+      "close": 15.66,
       "extra": {
-        "adr": 5.63,
+        "adr": 5.42,
         "runup": 54.2,
-        "base_depth": 21.3,
-        "ext10": 5.4,
+        "base_depth": 16.1,
+        "ext10": 1.6,
         "dvolM": 2.2,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "KVYO",
+      "exchange": "",
+      "close": 22.67,
+      "extra": {
+        "adr": 5.42,
+        "runup": 70.8,
+        "base_depth": 11.8,
+        "ext10": -4.3,
+        "dvolM": 9.4,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "KSS",
+      "exchange": "",
+      "close": 25.23,
+      "extra": {
+        "adr": 5.44,
+        "runup": 77.3,
+        "base_depth": 27.2,
+        "ext10": -3.6,
+        "dvolM": 7.7,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "SRRK",
+      "exchange": "",
+      "close": 53.81,
+      "extra": {
+        "adr": 5.52,
+        "runup": 47.8,
+        "base_depth": 14.0,
+        "ext10": 0.0,
+        "dvolM": 5.4,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "LYNX",
+      "exchange": "",
+      "close": 13.79,
+      "extra": {
+        "adr": 5.71,
+        "runup": 74.0,
+        "base_depth": 25.8,
+        "ext10": 2.1,
+        "dvolM": 0.4,
+        "trend200": "n/a"
+      }
+    },
+    {
+      "symbol": "KYMR",
+      "exchange": "",
+      "close": 165.13,
+      "extra": {
+        "adr": 5.72,
+        "runup": 78.8,
+        "base_depth": 25.0,
+        "ext10": -3.6,
+        "dvolM": 23.4,
         "trend200": "yes"
       }
     },
     {
       "symbol": "VYX",
       "exchange": "",
-      "close": 9.77,
+      "close": 9.72,
       "extra": {
         "adr": 5.82,
         "runup": 70.6,
-        "base_depth": 18.1,
-        "ext10": -2.6,
-        "dvolM": 1.7,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "JACK",
-      "exchange": "",
-      "close": 14.37,
-      "extra": {
-        "adr": 6.03,
-        "runup": 42.2,
-        "base_depth": 15.1,
-        "ext10": 0.7,
-        "dvolM": 0.3,
+        "base_depth": 17.2,
+        "ext10": -3.6,
+        "dvolM": 1.6,
         "trend200": "yes"
       }
     },
     {
       "symbol": "SCZM",
       "exchange": "",
-      "close": 8.42,
+      "close": 8.44,
       "extra": {
-        "adr": 6.04,
+        "adr": 5.99,
         "runup": 47.3,
-        "base_depth": 32.1,
-        "ext10": 7.4,
+        "base_depth": 27.5,
+        "ext10": 4.6,
         "dvolM": 0.3,
         "trend200": "yes"
       }
     },
     {
+      "symbol": "ATTO",
+      "exchange": "",
+      "close": 17.46,
+      "extra": {
+        "adr": 6.07,
+        "runup": 41.9,
+        "base_depth": 21.2,
+        "ext10": 4.2,
+        "dvolM": 0.2,
+        "trend200": "n/a"
+      }
+    },
+    {
+      "symbol": "HAWK",
+      "exchange": "",
+      "close": 18.0,
+      "extra": {
+        "adr": 6.11,
+        "runup": 86.1,
+        "base_depth": 24.8,
+        "ext10": -2.7,
+        "dvolM": 2.5,
+        "trend200": "n/a"
+      }
+    },
+    {
       "symbol": "BHVN",
       "exchange": "",
-      "close": 14.4,
+      "close": 15.31,
       "extra": {
-        "adr": 6.12,
+        "adr": 6.26,
         "runup": 47.1,
-        "base_depth": 21.9,
-        "ext10": 0.8,
+        "base_depth": 21.8,
+        "ext10": 5.0,
         "dvolM": 1.9,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "ALMR",
+      "symbol": "MTRI",
       "exchange": "",
-      "close": 32.28,
+      "close": 17.85,
       "extra": {
-        "adr": 6.17,
-        "runup": 44.4,
-        "base_depth": 22.1,
-        "ext10": 8.7,
-        "dvolM": 1.3,
-        "trend200": "n/a"
-      }
-    },
-    {
-      "symbol": "EVC",
-      "exchange": "",
-      "close": 9.21,
-      "extra": {
-        "adr": 6.53,
-        "runup": 67.2,
-        "base_depth": 14.2,
-        "ext10": -0.4,
-        "dvolM": 0.9,
+        "adr": 6.4,
+        "runup": 900.8,
+        "base_depth": 25.4,
+        "ext10": 9.2,
+        "dvolM": 0.0,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "PLBL",
+      "symbol": "TOP",
       "exchange": "",
-      "close": 8.09,
+      "close": 17.02,
       "extra": {
-        "adr": 6.62,
-        "runup": 87.9,
-        "base_depth": 24.4,
-        "ext10": -0.7,
-        "dvolM": 0.0,
+        "adr": 6.52,
+        "runup": 178.8,
+        "base_depth": 12.2,
+        "ext10": -1.8,
+        "dvolM": 0.2,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "CGON",
+      "exchange": "",
+      "close": 84.64,
+      "extra": {
+        "adr": 6.55,
+        "runup": 59.9,
+        "base_depth": 15.2,
+        "ext10": -3.2,
+        "dvolM": 13.5,
         "trend200": "yes"
       }
     },
     {
       "symbol": "KROS",
       "exchange": "",
-      "close": 13.13,
+      "close": 13.54,
       "extra": {
-        "adr": 6.72,
+        "adr": 6.59,
         "runup": 57.7,
         "base_depth": 22.4,
-        "ext10": 1.8,
+        "ext10": 3.0,
         "dvolM": 0.1,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "CPIX",
+      "symbol": "DTIL",
       "exchange": "",
-      "close": 8.18,
+      "close": 7.47,
       "extra": {
-        "adr": 6.87,
-        "runup": 112.3,
-        "base_depth": 32.3,
-        "ext10": 7.1,
+        "adr": 6.73,
+        "runup": 55.2,
+        "base_depth": 17.3,
+        "ext10": -8.5,
+        "dvolM": 0.2,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "VSAT",
+      "exchange": "",
+      "close": 71.61,
+      "extra": {
+        "adr": 6.75,
+        "runup": 41.9,
+        "base_depth": 29.3,
+        "ext10": 4.0,
+        "dvolM": 7.8,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "RPD",
+      "exchange": "",
+      "close": 17.5,
+      "extra": {
+        "adr": 6.76,
+        "runup": 78.8,
+        "base_depth": 22.5,
+        "ext10": 2.7,
+        "dvolM": 1.0,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "PLBL",
+      "exchange": "",
+      "close": 7.91,
+      "extra": {
+        "adr": 6.85,
+        "runup": 87.9,
+        "base_depth": 16.3,
+        "ext10": -0.8,
         "dvolM": 0.0,
         "trend200": "yes"
       }
@@ -704,91 +782,91 @@
     {
       "symbol": "REAL",
       "exchange": "",
-      "close": 11.82,
+      "close": 12.11,
       "extra": {
-        "adr": 6.88,
-        "runup": 49.4,
+        "adr": 6.87,
+        "runup": 46.8,
         "base_depth": 16.7,
-        "ext10": 1.4,
-        "dvolM": 4.0,
+        "ext10": 2.7,
+        "dvolM": 3.9,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "FOSL",
+      "symbol": "FROG",
       "exchange": "",
-      "close": 9.31,
+      "close": 111.34,
       "extra": {
-        "adr": 6.9,
-        "runup": 119.0,
-        "base_depth": 29.0,
-        "ext10": 6.5,
-        "dvolM": 0.7,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "TOP",
-      "exchange": "",
-      "close": 17.23,
-      "extra": {
-        "adr": 6.91,
-        "runup": 178.8,
-        "base_depth": 12.9,
-        "ext10": 0.1,
-        "dvolM": 0.2,
+        "adr": 6.89,
+        "runup": 65.6,
+        "base_depth": 21.8,
+        "ext10": -1.0,
+        "dvolM": 16.5,
         "trend200": "yes"
       }
     },
     {
       "symbol": "PXLW",
       "exchange": "",
-      "close": 7.02,
+      "close": 6.99,
       "extra": {
-        "adr": 6.93,
+        "adr": 6.9,
         "runup": 46.6,
-        "base_depth": 11.0,
-        "ext10": 1.2,
+        "base_depth": 6.5,
+        "ext10": 0.5,
         "dvolM": 0.1,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "FOSL",
+      "exchange": "",
+      "close": 8.95,
+      "extra": {
+        "adr": 6.99,
+        "runup": 111.6,
+        "base_depth": 25.9,
+        "ext10": 0.4,
+        "dvolM": 0.7,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "ENTG",
+      "exchange": "",
+      "close": 152.69,
+      "extra": {
+        "adr": 7.12,
+        "runup": 46.4,
+        "base_depth": 31.7,
+        "ext10": 3.7,
+        "dvolM": 22.0,
         "trend200": "yes"
       }
     },
     {
       "symbol": "EMBC",
       "exchange": "",
-      "close": 7.71,
+      "close": 7.8,
       "extra": {
-        "adr": 6.95,
-        "runup": 69.9,
+        "adr": 7.13,
+        "runup": 66.4,
         "base_depth": 33.2,
-        "ext10": 2.9,
+        "ext10": 1.7,
         "dvolM": 0.6,
         "trend200": "yes"
       }
     },
     {
-      "symbol": "DPC",
+      "symbol": "SJT",
       "exchange": "",
-      "close": 34.84,
+      "close": 4.56,
       "extra": {
-        "adr": 6.97,
-        "runup": 50.0,
-        "base_depth": 20.7,
-        "ext10": 1.2,
-        "dvolM": 4.5,
-        "trend200": "n/a"
-      }
-    },
-    {
-      "symbol": "DTIL",
-      "exchange": "",
-      "close": 8.14,
-      "extra": {
-        "adr": 7.25,
-        "runup": 55.2,
-        "base_depth": 22.8,
-        "ext10": -0.1,
-        "dvolM": 0.2,
+        "adr": 7.43,
+        "runup": 75.0,
+        "base_depth": 21.5,
+        "ext10": -3.9,
+        "dvolM": 0.1,
         "trend200": "yes"
       }
     }
