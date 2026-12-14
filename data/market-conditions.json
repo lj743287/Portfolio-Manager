@@ -1,61 +1,61 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-13T14:17:51.254665+00:00",
-  "as_of_market_date": "2026-12-11",
+  "generated_at_utc": "2026-12-14T15:27:30.593396+00:00",
+  "as_of_market_date": "2026-12-14",
   "source": "Alpaca IEX",
   "universe": {
     "exchanges": [
       "NASDAQ",
       "NYSE"
     ],
-    "catalogue_symbols": 5468,
-    "valid_history_symbols": 5464,
-    "eligible_symbols": 3094,
-    "failed_symbols": 4,
+    "catalogue_symbols": 5470,
+    "valid_history_symbols": 5463,
+    "eligible_symbols": 3095,
+    "failed_symbols": 7,
     "filters": {
       "min_price": 3.0,
       "min_avg_dollar_volume_20d": 250000.0,
       "min_daily_volume_for_4pct": 100000.0
     },
-    "valid_symbols": 5464,
+    "valid_symbols": 5463,
     "minimum_price": 3.0,
     "minimum_average_dollar_volume": 250000.0
   },
   "current": {
-    "date": "2026-12-11",
-    "coverage": 5439,
-    "eligible": 2678,
-    "up_4": 72,
-    "down_4": 92,
-    "up_45_10": 11,
-    "sp500_covered": 495,
-    "sp500_above_50ma": 197,
-    "sp500_pct_above_50ma": 39.8,
-    "up_25_quarter": 514,
-    "down_25_quarter": 660,
-    "bull_34_13": 757,
-    "bear_34_13": 1192,
-    "up_25_month": 52,
-    "down_25_month": 109,
-    "up_50_month": 7,
-    "down_50_month": 5,
-    "up_45_10_ma": 13.9,
-    "strong_buying_days_10": 4,
-    "strong_selling_days_10": 3
+    "date": "2026-12-14",
+    "coverage": 3987,
+    "eligible": 2581,
+    "up_4": 0,
+    "down_4": 4,
+    "up_45_10": 4,
+    "sp500_covered": 494,
+    "sp500_above_50ma": 199,
+    "sp500_pct_above_50ma": 40.28,
+    "up_25_quarter": 519,
+    "down_25_quarter": 609,
+    "bull_34_13": 762,
+    "bear_34_13": 1110,
+    "up_25_month": 56,
+    "down_25_month": 86,
+    "up_50_month": 9,
+    "down_50_month": 4,
+    "up_45_10_ma": 13.7,
+    "strong_buying_days_10": 3,
+    "strong_selling_days_10": 4
   },
   "ten_day_ratio": {
-    "date": "2026-12-11",
-    "up_total": 742,
-    "down_total": 767,
-    "ratio": 0.967,
+    "date": "2026-12-14",
+    "up_total": 616,
+    "down_total": 715,
+    "ratio": 0.862,
     "infinite": false
   },
   "oneq": {
     "symbol": "ONEQ",
-    "close": 93.11,
-    "ma10": 95.41,
-    "ma20": 95.1015,
-    "ret10_pct": -2.01,
+    "close": 94.21,
+    "ma10": 95.178,
+    "ma20": 94.864,
+    "ret10_pct": -2.403,
     "above": true
   },
   "condition": {
@@ -83,22 +83,17 @@
       "oneq_trend": 1
     },
     "signals": {
-      "oneq_ret10_pct": -2.01,
-      "ten_day_ratio_current": 0.967,
-      "ten_day_ratio_5_sessions_ago": 1.298,
-      "ten_day_ratio_change_5": -0.331,
-      "sp500_pct_above_50ma_current": 39.8,
-      "sp500_pct_above_50ma_5_sessions_ago": 63.77,
-      "sp500_pct_above_50ma_change_5": -23.97
+      "oneq_ret10_pct": -2.403,
+      "ten_day_ratio_current": 0.862,
+      "ten_day_ratio_5_sessions_ago": 1.976,
+      "ten_day_ratio_change_5": -1.114,
+      "sp500_pct_above_50ma_current": 40.28,
+      "sp500_pct_above_50ma_5_sessions_ago": 60.93,
+      "sp500_pct_above_50ma_change_5": -20.65
     }
   },
   "history": {
     "daily_breadth": [
-      {
-        "date": "2026-08-06",
-        "up_4": 97,
-        "down_4": 108
-      },
       {
         "date": "2026-08-07",
         "up_4": 177,
@@ -543,77 +538,75 @@
         "date": "2026-12-11",
         "up_4": 72,
         "down_4": 92
+      },
+      {
+        "date": "2026-12-14",
+        "up_4": 0,
+        "down_4": 4
       }
     ],
     "ten_day_ratio": [
       {
-        "date": "2026-08-06",
-        "up_total": 97,
-        "down_total": 108,
-        "ratio": 0.898,
-        "infinite": false
-      },
-      {
         "date": "2026-08-07",
-        "up_total": 274,
-        "down_total": 154,
-        "ratio": 1.779,
+        "up_total": 177,
+        "down_total": 46,
+        "ratio": 3.848,
         "infinite": false
       },
       {
         "date": "2026-08-10",
-        "up_total": 349,
-        "down_total": 222,
-        "ratio": 1.572,
+        "up_total": 252,
+        "down_total": 114,
+        "ratio": 2.211,
         "infinite": false
       },
       {
         "date": "2026-08-11",
-        "up_total": 402,
-        "down_total": 273,
-        "ratio": 1.473,
+        "up_total": 305,
+        "down_total": 165,
+        "ratio": 1.848,
         "infinite": false
       },
       {
         "date": "2026-08-12",
-        "up_total": 491,
-        "down_total": 303,
-        "ratio": 1.62,
+        "up_total": 394,
+        "down_total": 195,
+        "ratio": 2.021,
         "infinite": false
       },
       {
         "date": "2026-08-13",
-        "up_total": 611,
-        "down_total": 346,
-        "ratio": 1.766,
+        "up_total": 514,
+        "down_total": 238,
+        "ratio": 2.16,
         "infinite": false
       },
       {
         "date": "2026-08-14",
-        "up_total": 671,
-        "down_total": 371,
-        "ratio": 1.809,
+        "up_total": 574,
+        "down_total": 263,
+        "ratio": 2.183,
         "infinite": false
       },
       {
         "date": "2026-08-17",
-        "up_total": 712,
-        "down_total": 429,
-        "ratio": 1.66,
+        "up_total": 615,
+        "down_total": 321,
+        "ratio": 1.916,
         "infinite": false
       },
       {
         "date": "2026-08-18",
-        "up_total": 737,
-        "down_total": 553,
-        "ratio": 1.333,
+        "up_total": 640,
+        "down_total": 445,
+        "ratio": 1.438,
         "infinite": false
       },
       {
         "date": "2026-08-19",
-        "up_total": 914,
-        "down_total": 609,
-        "ratio": 1.501,
+        "up_total": 817,
+        "down_total": 501,
+        "ratio": 1.631,
         "infinite": false
       },
       {
@@ -1175,15 +1168,16 @@
         "down_total": 767,
         "ratio": 0.967,
         "infinite": false
+      },
+      {
+        "date": "2026-12-14",
+        "up_total": 616,
+        "down_total": 715,
+        "ratio": 0.862,
+        "infinite": false
       }
     ],
     "sp500_above_50ma": [
-      {
-        "date": "2026-08-06",
-        "pct": 64.23,
-        "above": 316,
-        "covered": 492
-      },
       {
         "date": "2026-08-07",
         "pct": 65.45,
@@ -1717,14 +1711,15 @@
         "pct": 39.8,
         "above": 197,
         "covered": 495
+      },
+      {
+        "date": "2026-12-14",
+        "pct": 40.28,
+        "above": 199,
+        "covered": 494
       }
     ],
     "up_45_10_ma": [
-      {
-        "date": "2026-08-06",
-        "count": 17,
-        "ma10": 5.2
-      },
       {
         "date": "2026-08-07",
         "count": 30,
@@ -2169,14 +2164,14 @@
         "date": "2026-12-11",
         "count": 11,
         "ma10": 13.9
+      },
+      {
+        "date": "2026-12-14",
+        "count": 4,
+        "ma10": 13.7
       }
     ],
     "primary_breadth": [
-      {
-        "date": "2026-08-06",
-        "up": 916,
-        "down": 425
-      },
       {
         "date": "2026-08-07",
         "up": 993,
@@ -2621,14 +2616,14 @@
         "date": "2026-12-11",
         "up": 514,
         "down": 660
+      },
+      {
+        "date": "2026-12-14",
+        "up": 519,
+        "down": 609
       }
     ],
     "fast_breadth": [
-      {
-        "date": "2026-08-06",
-        "bull": 1287,
-        "bear": 666
-      },
       {
         "date": "2026-08-07",
         "bull": 1363,
@@ -3073,17 +3068,15 @@
         "date": "2026-12-11",
         "bull": 757,
         "bear": 1192
+      },
+      {
+        "date": "2026-12-14",
+        "bull": 762,
+        "bear": 1110
       }
     ]
   },
   "ten_day_ratio_history": [
-    {
-      "date": "2026-08-06",
-      "up_total": 1143,
-      "down_total": 851,
-      "ratio": 1.343,
-      "infinite": false
-    },
     {
       "date": "2026-08-07",
       "up_total": 1264,
@@ -3705,6 +3698,13 @@
       "up_total": 742,
       "down_total": 767,
       "ratio": 0.967,
+      "infinite": false
+    },
+    {
+      "date": "2026-12-14",
+      "up_total": 616,
+      "down_total": 715,
+      "ratio": 0.862,
       "infinite": false
     }
   ],
