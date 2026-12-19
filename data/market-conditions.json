@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-18T06:24:51.231516+00:00",
-  "as_of_market_date": "2026-12-17",
+  "generated_at_utc": "2026-12-19T06:00:29.241375+00:00",
+  "as_of_market_date": "2026-12-18",
   "source": "Alpaca IEX",
   "universe": {
     "exchanges": [
@@ -10,7 +10,7 @@
     ],
     "catalogue_symbols": 5464,
     "valid_history_symbols": 5461,
-    "eligible_symbols": 3096,
+    "eligible_symbols": 3095,
     "failed_symbols": 3,
     "filters": {
       "min_price": 3.0,
@@ -22,58 +22,58 @@
     "minimum_average_dollar_volume": 250000.0
   },
   "current": {
-    "date": "2026-12-17",
-    "coverage": 4706,
-    "eligible": 2683,
-    "up_4": 228,
-    "down_4": 8,
-    "up_45_10": 7,
+    "date": "2026-12-18",
+    "coverage": 4716,
+    "eligible": 2689,
+    "up_4": 108,
+    "down_4": 18,
+    "up_45_10": 10,
     "sp500_covered": 495,
-    "sp500_above_50ma": 169,
-    "sp500_pct_above_50ma": 34.14,
-    "up_25_quarter": 604,
-    "down_25_quarter": 579,
-    "bull_34_13": 827,
-    "bear_34_13": 1084,
-    "up_25_month": 107,
-    "down_25_month": 42,
-    "up_50_month": 23,
+    "sp500_above_50ma": 207,
+    "sp500_pct_above_50ma": 41.82,
+    "up_25_quarter": 648,
+    "down_25_quarter": 558,
+    "bull_34_13": 888,
+    "bear_34_13": 990,
+    "up_25_month": 130,
+    "down_25_month": 25,
+    "up_50_month": 32,
     "down_50_month": 2,
-    "up_45_10_ma": 11.5,
-    "strong_buying_days_10": 3,
-    "strong_selling_days_10": 3
+    "up_45_10_ma": 10.9,
+    "strong_buying_days_10": 4,
+    "strong_selling_days_10": 2
   },
   "ten_day_ratio": {
-    "date": "2026-12-17",
-    "up_total": 764,
-    "down_total": 770,
-    "ratio": 0.992,
+    "date": "2026-12-18",
+    "up_total": 849,
+    "down_total": 712,
+    "ratio": 1.192,
     "infinite": false
   },
   "oneq": {
     "symbol": "ONEQ",
-    "close": 96.335,
-    "ma10": 93.6475,
-    "ma20": 94.3142,
-    "ret10_pct": -1.448,
+    "close": 98.12,
+    "ma10": 93.9395,
+    "ma20": 94.5107,
+    "ret10_pct": 3.067,
     "above": false
   },
   "condition": {
-    "label": "Red",
-    "raw_label": "Red",
-    "colour": "red",
-    "score": 0,
-    "points": 0,
+    "label": "Green",
+    "raw_label": "Green",
+    "colour": "green",
+    "score": 83,
+    "points": 5,
     "max_points": 6,
-    "positive_signals": 0,
+    "positive_signals": 3,
     "total_signals": 4,
-    "action": "The market tailwind is weak. Be highly selective and require exceptional stock-level setup and entry confirmation.",
+    "action": "Market momentum and breadth impulse are supportive. This is an environment signal only; individual entries still require the full setup and ORH trigger.",
     "breadth_cap": false,
     "breadth_cap_threshold": 30,
     "tests": {
-      "oneq_momentum": false,
-      "ten_day_breadth_momentum": false,
-      "sp500_participation_trend": false,
+      "oneq_momentum": true,
+      "ten_day_breadth_momentum": true,
+      "sp500_participation_trend": true,
       "oneq_trend": false
     },
     "weights": {
@@ -83,22 +83,17 @@
       "oneq_trend": 1
     },
     "signals": {
-      "oneq_ret10_pct": -1.448,
-      "ten_day_ratio_current": 0.992,
-      "ten_day_ratio_5_sessions_ago": 1.019,
-      "ten_day_ratio_change_5": -0.027,
-      "sp500_pct_above_50ma_current": 34.14,
-      "sp500_pct_above_50ma_5_sessions_ago": 41.21,
-      "sp500_pct_above_50ma_change_5": -7.07
+      "oneq_ret10_pct": 3.067,
+      "ten_day_ratio_current": 1.192,
+      "ten_day_ratio_5_sessions_ago": 0.967,
+      "ten_day_ratio_change_5": 0.225,
+      "sp500_pct_above_50ma_current": 41.82,
+      "sp500_pct_above_50ma_5_sessions_ago": 39.8,
+      "sp500_pct_above_50ma_change_5": 2.02
     }
   },
   "history": {
     "daily_breadth": [
-      {
-        "date": "2026-08-12",
-        "up_4": 89,
-        "down_4": 30
-      },
       {
         "date": "2026-08-13",
         "up_4": 120,
@@ -541,79 +536,77 @@
       },
       {
         "date": "2026-12-17",
-        "up_4": 228,
+        "up_4": 229,
         "down_4": 8
+      },
+      {
+        "date": "2026-12-18",
+        "up_4": 108,
+        "down_4": 18
       }
     ],
     "ten_day_ratio": [
       {
-        "date": "2026-08-12",
-        "up_total": 89,
-        "down_total": 30,
-        "ratio": 2.967,
-        "infinite": false
-      },
-      {
         "date": "2026-08-13",
-        "up_total": 209,
-        "down_total": 73,
-        "ratio": 2.863,
+        "up_total": 120,
+        "down_total": 43,
+        "ratio": 2.791,
         "infinite": false
       },
       {
         "date": "2026-08-14",
-        "up_total": 269,
-        "down_total": 98,
-        "ratio": 2.745,
+        "up_total": 180,
+        "down_total": 68,
+        "ratio": 2.647,
         "infinite": false
       },
       {
         "date": "2026-08-17",
-        "up_total": 310,
-        "down_total": 156,
-        "ratio": 1.987,
+        "up_total": 221,
+        "down_total": 126,
+        "ratio": 1.754,
         "infinite": false
       },
       {
         "date": "2026-08-18",
-        "up_total": 335,
-        "down_total": 280,
-        "ratio": 1.196,
+        "up_total": 246,
+        "down_total": 250,
+        "ratio": 0.984,
         "infinite": false
       },
       {
         "date": "2026-08-19",
-        "up_total": 512,
-        "down_total": 336,
-        "ratio": 1.524,
+        "up_total": 423,
+        "down_total": 306,
+        "ratio": 1.382,
         "infinite": false
       },
       {
         "date": "2026-08-20",
-        "up_total": 548,
-        "down_total": 412,
-        "ratio": 1.33,
+        "up_total": 459,
+        "down_total": 382,
+        "ratio": 1.202,
         "infinite": false
       },
       {
         "date": "2026-08-21",
-        "up_total": 634,
-        "down_total": 427,
-        "ratio": 1.485,
+        "up_total": 545,
+        "down_total": 397,
+        "ratio": 1.373,
         "infinite": false
       },
       {
         "date": "2026-08-24",
-        "up_total": 660,
-        "down_total": 484,
-        "ratio": 1.364,
+        "up_total": 571,
+        "down_total": 454,
+        "ratio": 1.258,
         "infinite": false
       },
       {
         "date": "2026-08-25",
-        "up_total": 737,
-        "down_total": 497,
-        "ratio": 1.483,
+        "up_total": 648,
+        "down_total": 467,
+        "ratio": 1.388,
         "infinite": false
       },
       {
@@ -1171,19 +1164,20 @@
       },
       {
         "date": "2026-12-17",
-        "up_total": 764,
+        "up_total": 765,
         "down_total": 770,
-        "ratio": 0.992,
+        "ratio": 0.994,
+        "infinite": false
+      },
+      {
+        "date": "2026-12-18",
+        "up_total": 849,
+        "down_total": 712,
+        "ratio": 1.192,
         "infinite": false
       }
     ],
     "sp500_above_50ma": [
-      {
-        "date": "2026-08-12",
-        "pct": 64.91,
-        "above": 320,
-        "covered": 493
-      },
       {
         "date": "2026-08-13",
         "pct": 68.36,
@@ -1717,14 +1711,15 @@
         "pct": 34.14,
         "above": 169,
         "covered": 495
+      },
+      {
+        "date": "2026-12-18",
+        "pct": 41.82,
+        "above": 207,
+        "covered": 495
       }
     ],
     "up_45_10_ma": [
-      {
-        "date": "2026-08-12",
-        "count": 70,
-        "ma10": 20.9
-      },
       {
         "date": "2026-08-13",
         "count": 37,
@@ -2169,14 +2164,14 @@
         "date": "2026-12-17",
         "count": 7,
         "ma10": 11.5
+      },
+      {
+        "date": "2026-12-18",
+        "count": 10,
+        "ma10": 10.9
       }
     ],
     "primary_breadth": [
-      {
-        "date": "2026-08-12",
-        "up": 1001,
-        "down": 376
-      },
       {
         "date": "2026-08-13",
         "up": 1024,
@@ -2620,15 +2615,15 @@
       {
         "date": "2026-12-17",
         "up": 604,
-        "down": 579
+        "down": 581
+      },
+      {
+        "date": "2026-12-18",
+        "up": 648,
+        "down": 558
       }
     ],
     "fast_breadth": [
-      {
-        "date": "2026-08-12",
-        "bull": 1278,
-        "bear": 617
-      },
       {
         "date": "2026-08-13",
         "bull": 1257,
@@ -3072,18 +3067,16 @@
       {
         "date": "2026-12-17",
         "bull": 827,
-        "bear": 1084
+        "bear": 1086
+      },
+      {
+        "date": "2026-12-18",
+        "bull": 888,
+        "bear": 990
       }
     ]
   },
   "ten_day_ratio_history": [
-    {
-      "date": "2026-08-12",
-      "up_total": 1157,
-      "down_total": 570,
-      "ratio": 2.03,
-      "infinite": false
-    },
     {
       "date": "2026-08-13",
       "up_total": 1123,
@@ -3702,9 +3695,16 @@
     },
     {
       "date": "2026-12-17",
-      "up_total": 764,
+      "up_total": 765,
       "down_total": 770,
-      "ratio": 0.992,
+      "ratio": 0.994,
+      "infinite": false
+    },
+    {
+      "date": "2026-12-18",
+      "up_total": 849,
+      "down_total": 712,
+      "ratio": 1.192,
       "infinite": false
     }
   ],
