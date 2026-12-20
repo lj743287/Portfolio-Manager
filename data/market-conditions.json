@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-19T06:00:29.241375+00:00",
+  "generated_at_utc": "2026-12-20T05:59:24.701849+00:00",
   "as_of_market_date": "2026-12-18",
   "source": "Alpaca IEX",
   "universe": {
@@ -23,8 +23,8 @@
   },
   "current": {
     "date": "2026-12-18",
-    "coverage": 4716,
-    "eligible": 2689,
+    "coverage": 5439,
+    "eligible": 2692,
     "up_4": 108,
     "down_4": 18,
     "up_45_10": 10,
@@ -33,7 +33,7 @@
     "sp500_pct_above_50ma": 41.82,
     "up_25_quarter": 648,
     "down_25_quarter": 558,
-    "bull_34_13": 888,
+    "bull_34_13": 889,
     "bear_34_13": 990,
     "up_25_month": 130,
     "down_25_month": 25,
@@ -3071,7 +3071,7 @@
       },
       {
         "date": "2026-12-18",
-        "bull": 888,
+        "bull": 889,
         "bear": 990
       }
     ]
