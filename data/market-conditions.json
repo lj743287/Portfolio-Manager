@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-25T07:33:09.325571+00:00",
+  "generated_at_utc": "2026-12-26T07:06:15.028710+00:00",
   "as_of_market_date": "2026-12-24",
   "source": "Alpaca IEX",
   "universe": {
@@ -9,32 +9,32 @@
       "NYSE"
     ],
     "catalogue_symbols": 5456,
-    "valid_history_symbols": 5452,
+    "valid_history_symbols": 5453,
     "eligible_symbols": 3090,
-    "failed_symbols": 4,
+    "failed_symbols": 3,
     "filters": {
       "min_price": 3.0,
       "min_avg_dollar_volume_20d": 250000.0,
       "min_daily_volume_for_4pct": 100000.0
     },
-    "valid_symbols": 5452,
+    "valid_symbols": 5453,
     "minimum_price": 3.0,
     "minimum_average_dollar_volume": 250000.0
   },
   "current": {
     "date": "2026-12-24",
-    "coverage": 4436,
-    "eligible": 2655,
+    "coverage": 5434,
+    "eligible": 2677,
     "up_4": 12,
     "down_4": 0,
     "up_45_10": 9,
-    "sp500_covered": 494,
+    "sp500_covered": 495,
     "sp500_above_50ma": 258,
-    "sp500_pct_above_50ma": 52.23,
-    "up_25_quarter": 661,
-    "down_25_quarter": 508,
-    "bull_34_13": 891,
-    "bear_34_13": 768,
+    "sp500_pct_above_50ma": 52.12,
+    "up_25_quarter": 664,
+    "down_25_quarter": 511,
+    "bull_34_13": 897,
+    "bear_34_13": 774,
     "up_25_month": 148,
     "down_25_month": 25,
     "up_50_month": 24,
@@ -87,9 +87,9 @@
       "ten_day_ratio_current": 1.966,
       "ten_day_ratio_5_sessions_ago": 0.992,
       "ten_day_ratio_change_5": 0.974,
-      "sp500_pct_above_50ma_current": 52.23,
+      "sp500_pct_above_50ma_current": 52.12,
       "sp500_pct_above_50ma_5_sessions_ago": 34.34,
-      "sp500_pct_above_50ma_change_5": 17.89
+      "sp500_pct_above_50ma_change_5": 17.78
     }
   },
   "history": {
@@ -1714,9 +1714,9 @@
       },
       {
         "date": "2026-12-24",
-        "pct": 52.23,
+        "pct": 52.12,
         "above": 258,
-        "covered": 494
+        "covered": 495
       }
     ],
     "up_45_10_ma": [
@@ -2619,8 +2619,8 @@
       },
       {
         "date": "2026-12-24",
-        "up": 661,
-        "down": 508
+        "up": 664,
+        "down": 511
       }
     ],
     "fast_breadth": [
@@ -3071,8 +3071,8 @@
       },
       {
         "date": "2026-12-24",
-        "bull": 891,
-        "bear": 768
+        "bull": 897,
+        "bear": 774
       }
     ]
   },
