@@ -1,7 +1,7 @@
 {
   "scan_id": "orb",
   "label": "ORB Continuation",
-  "generated_utc": "2026-12-25T02:39:59Z",
+  "generated_utc": "2026-12-26T02:25:32Z",
   "status": "ok",
   "count": 78,
   "columns": [
@@ -22,7 +22,7 @@
       "runup_max": 1000.0,
       "liquidity_filter": false
     },
-    "universe": 5713
+    "universe": 5714
   },
   "rows": [
     {
@@ -84,8 +84,8 @@
       "extra": {
         "adr": 3.57,
         "runup": 387.7,
-        "base_depth": 57.4,
-        "ext10": 6.0,
+        "base_depth": 20.3,
+        "ext10": 0.6,
         "dvolM": 0.0,
         "trend200": "yes"
       }
@@ -126,6 +126,19 @@
         "base_depth": 7.0,
         "ext10": 0.7,
         "dvolM": 42.4,
+        "trend200": "yes"
+      }
+    },
+    {
+      "symbol": "STFS",
+      "exchange": "",
+      "close": 6.16,
+      "extra": {
+        "adr": 3.68,
+        "runup": 75.5,
+        "base_depth": 13.1,
+        "ext10": 3.5,
+        "dvolM": 0.1,
         "trend200": "yes"
       }
     },
@@ -204,19 +217,6 @@
         "base_depth": 17.7,
         "ext10": 7.1,
         "dvolM": 91.2,
-        "trend200": "yes"
-      }
-    },
-    {
-      "symbol": "STFS",
-      "exchange": "",
-      "close": 6.16,
-      "extra": {
-        "adr": 3.89,
-        "runup": 81.2,
-        "base_depth": 13.1,
-        "ext10": 4.1,
-        "dvolM": 0.1,
         "trend200": "yes"
       }
     },
