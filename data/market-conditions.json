@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-27T06:58:20.097530+00:00",
+  "generated_at_utc": "2026-12-28T07:54:24.226798+00:00",
   "as_of_market_date": "2026-12-24",
   "source": "Alpaca IEX",
   "universe": {
@@ -8,22 +8,22 @@
       "NASDAQ",
       "NYSE"
     ],
-    "catalogue_symbols": 5456,
-    "valid_history_symbols": 5453,
+    "catalogue_symbols": 5454,
+    "valid_history_symbols": 5450,
     "eligible_symbols": 3090,
-    "failed_symbols": 3,
+    "failed_symbols": 4,
     "filters": {
       "min_price": 3.0,
       "min_avg_dollar_volume_20d": 250000.0,
       "min_daily_volume_for_4pct": 100000.0
     },
-    "valid_symbols": 5453,
+    "valid_symbols": 5450,
     "minimum_price": 3.0,
     "minimum_average_dollar_volume": 250000.0
   },
   "current": {
     "date": "2026-12-24",
-    "coverage": 5434,
+    "coverage": 5431,
     "eligible": 2677,
     "up_4": 12,
     "down_4": 0,
