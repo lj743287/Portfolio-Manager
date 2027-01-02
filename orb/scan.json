@@ -1,7 +1,7 @@
 {
   "scan_id": "orb",
   "label": "ORB Continuation",
-  "generated_utc": "2027-01-01T02:49:18Z",
+  "generated_utc": "2027-01-02T02:44:58Z",
   "status": "ok",
   "count": 95,
   "columns": [
@@ -58,8 +58,8 @@
       "extra": {
         "adr": 3.52,
         "runup": 347.4,
-        "base_depth": 7.0,
-        "ext10": -0.3,
+        "base_depth": 2.6,
+        "ext10": 0.0,
         "dvolM": 0.0,
         "trend200": "yes"
       }
